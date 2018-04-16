@@ -3,7 +3,7 @@ Original Muller's Method Paper: [http://www.jstor.org/stable/2001916](http://www
 Find out more about ILLIAC: [https://music.illinois.edu/ems-history-illiac-i](https://music.illinois.edu/ems-history-illiac-i)  
 Muller's Method on Wolfram: [http://mathworld.wolfram.com/MullersMethod.html](http://mathworld.wolfram.com/MullersMethod.html)
 
-Example code is given in the [muller.py](https://github.com/osveliz/numerical-veliz/blob/master/muller.py) file written in Python finds the roots of the function f(x) = x^3 - x^2 - x - 1 using the starting points 0, 1, and 2. I used Python because it has convenient ways to perform math on complex numbers which are a key use case for Muller's Method. If you would like to alter the starting points change:
+Example code is given in the [muller.py](https://github.com/osveliz/numerical-veliz/blob/master/muller.py) file, written in Python, which finds the roots of the function f(x) = x^3 - x^2 - x - 1 using the starting points 0, 1, and 2. I used Python because it has convenient ways to perform math on complex numbers which are a key use case for Muller's Method. If you would like to alter the starting points change:
 ***
 `xnm2 = 0`  
 `xnm1 = 1`  

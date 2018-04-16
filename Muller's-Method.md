@@ -1,4 +1,4 @@
-Video for Muller's Method can be found here [Muller's Method](https://youtu.be/XIIEjwtkONc)  
+Video for Muller's Method can be found here [https://youtu.be/XIIEjwtkONc](https://youtu.be/XIIEjwtkONc)  
 Original Muller's Method Paper: [http://www.jstor.org/stable/2001916](http://www.jstor.org/stable/2001916)  
 Find out more about ILLIAC: [https://music.illinois.edu/ems-history-illiac-i](https://music.illinois.edu/ems-history-illiac-i)  
 Muller's Method on Wolfram: [http://mathworld.wolfram.com/MullersMethod.html](http://mathworld.wolfram.com/MullersMethod.html)

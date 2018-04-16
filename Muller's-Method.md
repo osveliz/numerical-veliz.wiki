@@ -24,4 +24,4 @@ to
 `xn = 0`
 
 ***
-To run the program type have [Python](https://www.python.org/) installed then type `python muller.py` in the terminal in the directory where muller.py is saved. If you're rather not use the terminal use an IDE like [Geany](https://www.geany.org/) to open and run the program.
+To run the program have [Python](https://www.python.org/) installed then type `python muller.py` in the terminal in the directory where muller.py is saved. If you'rd rather not use the terminal use an IDE like [Geany](https://www.geany.org/) to open and run the program.

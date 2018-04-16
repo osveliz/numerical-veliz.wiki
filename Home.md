@@ -4,3 +4,4 @@ These programs for examples for numerical analysis tutorial videos created by Os
 
 Videos so far
 * [False Position Method - Regula Falsi](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
+* [Muller's Method](https://github.com/osveliz/numerical-veliz/wiki/Muller's-Method)

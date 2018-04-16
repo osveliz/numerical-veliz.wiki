@@ -13,4 +13,4 @@ to
 
 `double startA = -2, startB = 0;//interval`
 ***
-To run the program type have C installed (I recommend GNU) then type `gcc falsePosition.c -o falsePosition.exe` and then `./falsePosition.exe` (or `falsePosition.exe` if using Windows) in the terminal in the directory where falsePosition.c is saved. If you're rather not use the terminal use an IDE like [Geany](https://www.geany.org/) to open, build, and run the program.
+To run the program have C installed (I recommend GNU) then type `gcc falsePosition.c -o falsePosition.exe` and then `./falsePosition.exe` (or `falsePosition.exe` if using Windows) in the terminal in the directory where falsePosition.c is saved. If you'd rather not use the terminal use an IDE like [Geany](https://www.geany.org/) to open, build, and run the program.

@@ -1,6 +1,6 @@
 The video for finding and widening the Interval of Convergence for Newton-type methods can be found here [https://youtu.be/zyXRo8Qjj0A](https://youtu.be/zyXRo8Qjj0A)
 
-Example code is given in the [IntervalConvergence.r](https://github.com/osveliz/numerical-veliz/blob/master/IntervalConvergence.r) file, written in R, plots iterations of Newton's method as well as computes and plots the interval of convergence for the function f(x) = arctan(x). If you would like to alter the output image type to svg change:
+Example code is given in the [IntervalConverge.r](https://github.com/osveliz/numerical-veliz/blob/master/IntervalConverge.r) file, written in R, plots iterations of Newton's method as well as computes and plots the interval of convergence for the function f(x) = arctan(x). If you would like to alter the output image type to svg change:
 ***
 
 `pdf(paste("newton", xn, "gamma", gam, "max", max, ".pdf", sep = ""))`

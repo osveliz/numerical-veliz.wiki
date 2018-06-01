@@ -6,3 +6,4 @@ Code so far:
 * [False Position Method - Regula Falsi](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
 * [Muller's Method](https://github.com/osveliz/numerical-veliz/wiki/Muller's-Method)
 * [Interval of Convergence](https://github.com/osveliz/numerical-veliz/wiki/Interval-of-Convergence-for-Root-Finding-Methods)
+* [Brent's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)

@@ -5,8 +5,8 @@ These programs for examples for numerical analysis tutorial videos created by Os
 Code so far:
 * [Bisection Method](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
 * [False Position Method - Regula Falsi](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
+* [Interval of Convergence - Newton Methods](https://github.com/osveliz/numerical-veliz/wiki/Interval-of-Convergence-for-Root-Finding-Methods)
 * [Muller's Method](https://github.com/osveliz/numerical-veliz/wiki/Muller's-Method)
-* [Interval of Convergence](https://github.com/osveliz/numerical-veliz/wiki/Interval-of-Convergence-for-Root-Finding-Methods)
 * [Dekker's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Inverse Quadratic Interpolation](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Brent's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)

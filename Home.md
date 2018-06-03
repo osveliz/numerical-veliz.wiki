@@ -3,6 +3,7 @@
 These programs for examples for numerical analysis tutorial videos created by Oscar Veliz [https://www.youtube.com/OscarVeliz](https://www.youtube.com/OscarVeliz)
 
 Code so far:
+* [Bisection Method](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
 * [False Position Method - Regula Falsi](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
 * [Muller's Method](https://github.com/osveliz/numerical-veliz/wiki/Muller's-Method)
 * [Interval of Convergence](https://github.com/osveliz/numerical-veliz/wiki/Interval-of-Convergence-for-Root-Finding-Methods)

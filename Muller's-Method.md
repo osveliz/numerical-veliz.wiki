@@ -5,23 +5,27 @@ Muller's Method on Wolfram: [http://mathworld.wolfram.com/MullersMethod.html](ht
 
 Example code is given in the [muller.py](https://github.com/osveliz/numerical-veliz/blob/master/muller.py) file, written in Python, which finds the roots of the function f(x) = x^3 - x^2 - x - 1 using the starting points 0, 1, and 2. I used Python because it has convenient ways to perform math on complex numbers which are a key use case for Muller's Method. If you would like to alter the starting points change:
 ***
-`xnm2 = 0`  
-`xnm1 = 1`  
-`xn = 2`  
-`#xnm2 = -2`  
-`#xnm1 = -1`  
-`#xn = 0`
+~~~~
+xnm2 = 0  
+xnm1 = 1  
+xn = 2  
+#xnm2 = -2  
+#xnm1 = -1  
+#xn = 0  
+~~~~
 
 ***
 to
 
 ***
-`#xnm2 = 0`  
-`#xnm1 = 1`  
-`#xn = 2`  
-`xnm2 = -2`  
-`xnm1 = -1`  
-`xn = 0`
 
+~~~~
+#xnm2 = 0  
+#xnm1 = 1  
+#xn = 2  
+xnm2 = -2  
+xnm1 = -1  
+xn = 0  
+~~~~
 ***
 To run the program have [Python](https://www.python.org/) installed then type `python muller.py` in the terminal in the directory where muller.py is saved. If you'rd rather not use the terminal use an IDE like [Geany](https://www.geany.org/) to open and run the program.

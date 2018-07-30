@@ -28,4 +28,4 @@ xnm1 = -1
 xn = 0  
 ~~~~
 ***
-To run the program have [Python](https://www.python.org/) installed then type `python muller.py` in the terminal in the directory where muller.py is saved. If you'rd rather not use the terminal use an IDE like [Geany](https://www.geany.org/) to open and run the program.
+You can execute the program online via [CodingGround](http://tpcg.io/06R9ae). To run the program locally have [Python](https://www.python.org/) installed then type `python muller.py` in the terminal in the directory where muller.py is saved. If you'd rather not use the terminal use an IDE like [Geany](https://www.geany.org/) to open and run the program.

@@ -5,10 +5,10 @@ Example code is given in [Horner.jl](https://github.com/osveliz/numerical-veliz/
 To change the polynomial being solved update the coefficients stored here `p = [-2310, 727, 382, -72, -8, 1]` meaning x<sup>5</sup> - 8x<sup>4</sup> - 72x<sup>3</sup> + 382x<sup>2</sup> + 727x - 2310.
 
 Reference links:
-* Horner's paper []()
-* Ruffini []()
-* Chemla's paper []()
-* Qin Jiushao []()
-* Sharaf al-Dīn al-Tūsī []()
-* Jia Xian []()
-* Yong's paper []()
+* Horner's paper [https://www.jstor.org/stable/107508](https://www.jstor.org/stable/107508)
+* Ruffini [https://doi.org/10.1090/S0002-9904-1911-02072-9](https://doi.org/10.1090/S0002-9904-1911-02072-9)
+* Chemla's paper [https://doi.org/10.1017/S0957423900001235](https://doi.org/10.1017/S0957423900001235)
+* Qin Jiushao [http://citeseerx.ist.psu.edu/](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.454.4986&rep=rep1&type=pdf#page=169)
+* Sharaf al-Dīn al-Tūsī [https://doi.org/10.1016/0315-0860(89)90099-2](https://doi.org/10.1016/0315-0860(89)90099-2)
+* Jia Xian [https://www.math.vt.edu/people/brown/doc/fibo_number.pdf](https://www.math.vt.edu/people/brown/doc/fibo_number.pdf)
+* Yong's paper [https://sms.math.nus.edu.sg]( https://sms.math.nus.edu.sg/smsmedley/Vol-14-1/The%20development%20of%20polynomial%20equations%20in%20traditional%20China(Lam%20Lay%20Yong).pdf)

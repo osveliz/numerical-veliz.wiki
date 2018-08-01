@@ -13,5 +13,6 @@ Code so far:
 * [Brent's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Aitken's Δ² Method](https://github.com/osveliz/numerical-veliz/wiki/Steffensen's-Method)
 * [Steffensen's Method](https://github.com/osveliz/numerical-veliz/wiki/Steffensen's-Method)
+* [Horner's Method](https://github.com/osveliz/numerical-veliz/wiki/Horner's-Method)
 
-These examples are written in various languages such as C, Python, Haskell, SML/NJ, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language and that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials.
+These examples are written in various languages such as C, Python, Haskell, SML/NJ, Julia, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language and that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials.

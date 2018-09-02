@@ -1,0 +1,3 @@
+The video covering Power Method, Inverse Power Method, and Rayleigh Quotient can be found here [https://youtu.be/LHlg_lfihiA](https://youtu.be/LHlg_lfihiA)
+
+Example code is given in [PowerMethod.ml](https://github.com/osveliz/numerical-veliz/blob/master/PowerMethod.ml) file, written in OCAML it has Power Method, Inverse Power Method, and Rayleigh Quotient. You can run the program online from [CodingGround]( http://tpcg.io/2kW5k1 ). To run the program locally have OCAML installed [ocaml.org/](https://ocaml.org/) then type `ocaml PowerMethod.ml`in the terminal in the directory where PowerMethod.ml is saved. If you'd rather not use the terminal use an IDE instead like [Geany](https://www.geany.org/) to run the program (change the execute option to `ocaml %e.ml`).

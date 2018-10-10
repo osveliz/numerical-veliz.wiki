@@ -11,6 +11,8 @@ Code so far:
 * [Dekker's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Inverse Quadratic Interpolation](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Brent's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
+* [Fixed Point Iteration](https://github.com/osveliz/numerical-veliz/wiki/Fixed-Point-Iteration)
+* [Wegstein's Method](https://github.com/osveliz/numerical-veliz/wiki/Wegstein's-Method)
 * [Aitken's Δ² Method](https://github.com/osveliz/numerical-veliz/wiki/Steffensen's-Method)
 * [Steffensen's Method](https://github.com/osveliz/numerical-veliz/wiki/Steffensen's-Method)
 * [Horner's Method](https://github.com/osveliz/numerical-veliz/wiki/Horner's-Method)

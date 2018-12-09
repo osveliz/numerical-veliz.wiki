@@ -1,0 +1,8 @@
+The video covering the Newton Bisection Hybrid (Newt-Safe) can be found here [https://youtu.be/FD3BPTMGJds](https://youtu.be/FD3BPTMGJds)
+
+Example code is given in [NewtSafe.adb](https://github.com/osveliz/numerical-veliz/blob/master/NewtSafe.adb) file, written in Ada. You can run the program via [CodingGround]( http://tpcg.io/g7PCYV). To run the program locally have Ada installed [MinGW.org](http://www.mingw.org/) then type `gnatmake NewtSafe.adb` in the terminal in the directory where Newt is saved then type `newtsafe` to run. If you'd rather not use the terminal use an IDE instead like [Geany](https://www.geany.org/) to build and run the program.
+
+Reference links:
+* Marc Spiegelman [https://www.ldeo.columbia.edu/~mspieg/e4300/BlankPDFs/Lecture06_blank.pdf](https://www.ldeo.columbia.edu/~mspieg/e4300/BlankPDFs/Lecture06_blank.pdf)
+* rtsafe from Numerical Recipes [http://numerical.recipes/](http://numerical.recipes/)
+* Numerical Methods That Work by Forman S. Acton [https://books.google.com/books?id=cGnSMGSE5Y4C&lpg=PA41&pg=PA51#v=onepage&q&f=false](https://books.google.com/books?id=cGnSMGSE5Y4C&lpg=PA41&pg=PA51#v=onepage&q&f=false)

@@ -12,6 +12,7 @@ Code so far:
 * [Inverse Quadratic Interpolation](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Brent's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Newt-Safe](https://github.com/osveliz/numerical-veliz/wiki/NewtSafe)
+* [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal)
 * [Fixed Point Iteration](https://github.com/osveliz/numerical-veliz/wiki/Fixed-Point-Iteration)
 * [Wegstein's Method](https://github.com/osveliz/numerical-veliz/wiki/Wegstein's-Method)
 * [Aitken's Δ² Method](https://github.com/osveliz/numerical-veliz/wiki/Steffensen's-Method)
@@ -21,4 +22,4 @@ Code so far:
 * [Inverse Power Method](https://github.com/osveliz/numerical-veliz/wiki/Power-Method)
 * [Rayleigh Quotient](https://github.com/osveliz/numerical-veliz/wiki/Power-Method)
 
-These examples are written in various languages such as C, Python, Haskell, SML/NJ, Julia, Ada, OCaml, Kotlin, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language and that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials.
+These examples are written in various languages such as C, Python, Haskell, SML/NJ, Julia, Ada, OCaml, Kotlin, gnuplot, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language and that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials.

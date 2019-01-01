@@ -20,7 +20,7 @@ a = {.25,.25}
 p(z) = z**3 - 1
 dp(z) = 3*z**2
 ```
-![z^3-1,a=.25+.25i](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/zcube8.png)
+![z^3-1,a=.25+.25i](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/zcube6.png)
 
 Reference links:
 * Numerical Recipes [http://numerical.recipes/](http://numerical.recipes/)

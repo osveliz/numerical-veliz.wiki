@@ -6,19 +6,24 @@ The following fractals were created using the following functions and settings c
 
 # sin(z)
 ```
+centerx = pi / 2
+centeri = 0
+r = .05
+a = {1,0} #1+0*i
 p(z) = sin(z)
 dp(z) = cos(z)
 ```
 ![sin(z)](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/sin3.png)
 # z<sup>8</sup>-15z<sup>4</sup>+16
 ```
+a = {1,0} #1+0*i
 p(z) = z**8 - 15*z**4 + 16
 dp(z) = 8*z**7 - 60*z**3
 ```
 ![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z8-1.png)
-# z<sup>3</sup> - 1 (a = ¼ + ¼*i)
+# z<sup>3</sup> - 1
 ```
-a = {.25,.25}
+a = {.25,.25} #1/4+i/4
 p(z) = z**3 - 1
 dp(z) = 3*z**2
 ```

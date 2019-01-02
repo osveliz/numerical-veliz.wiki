@@ -6,7 +6,7 @@ Code so far:
 * [Bisection Method](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
 * [False Position Method - Regula Falsi](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
 * [Secant Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
-* [Interval of Convergence - Newton Methods](https://github.com/osveliz/numerical-veliz/wiki/Interval-of-Convergence-for-Root-Finding-Methods)
+* [Interval of Convergence - Newton Methods](https://github.com/osveliz/numerical-veliz/wiki/Newton's-Method-Interval-of-Convergence)
 * [Muller's Method](https://github.com/osveliz/numerical-veliz/wiki/Muller's-Method)
 * [Dekker's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Inverse Quadratic Interpolation](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)

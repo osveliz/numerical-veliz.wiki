@@ -33,4 +33,4 @@ Complex numbers like 0 + i are defined in gnuplot like `{0,1}` and can be used i
 
 Reference links:
 * Numerical Recipes [http://numerical.recipes/](http://numerical.recipes/)
-* Wikipedia: Newton Fractal https://en.wikipedia.org/wiki/Newton_fractal](https://en.wikipedia.org/wiki/Newton_fractal)
+* Wikipedia: Newton Fractal [https://en.wikipedia.org/wiki/Newton_fractal](https://en.wikipedia.org/wiki/Newton_fractal)

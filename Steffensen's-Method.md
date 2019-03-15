@@ -6,3 +6,6 @@ Reference links:
 * Aitken's paper [https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/xxvon-bernoullis-numerical-solution-of-algebraic-equations/64D4A7C56F1EFEC696AF68D7870DB451](https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/xxvon-bernoullis-numerical-solution-of-algebraic-equations/64D4A7C56F1EFEC696AF68D7870DB451)
 * Steffensen's paper [https://www.tandfonline.com/doi/abs/10.1080/03461238.1933.10419209](https://www.tandfonline.com/doi/abs/10.1080/03461238.1933.10419209)
 * Version 2.0 [https://www.sciencedirect.com/science/article/pii/S1110256X1300028X](https://www.sciencedirect.com/science/article/pii/S1110256X1300028X)
+
+# Generalized Aitken-Steffensen
+The video showing how to derive generalized Aitken's Δ² Method and generalized Steffensen's Method can be found [here](https://youtu.be/-x9_fSNrX3w). The [code](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/FixedPointAitkenSteffensen.rs) and [documentation](https://github.com/osveliz/numerical-veliz/wiki/Fixed-Point-Iteration) are given along with Fixed Point Iteration for Nonlinear Systems of Equations.

@@ -1,25 +1,31 @@
 # Welcome to the numerical-veliz wiki!
 
-These programs for examples for numerical analysis tutorial videos created by Oscar Veliz [https://www.youtube.com/OscarVeliz](https://www.youtube.com/OscarVeliz)
+These programs for examples for numerical analysis tutorial videos created by Oscar Veliz [https://www.youtube.com/OscarVeliz](https://www.youtube.com/OscarVeliz). The topics so far include:
 
-Code so far:
+## Root-Finding
 * [Bisection Method](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
 * [False Position Method - Regula Falsi](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
-* [Secant Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
-* [Interval of Convergence - Newton Methods](https://github.com/osveliz/numerical-veliz/wiki/Newton's-Method-Interval-of-Convergence)
-* [Muller's Method](https://github.com/osveliz/numerical-veliz/wiki/Muller's-Method)
-* [Dekker's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
-* [Inverse Quadratic Interpolation](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
-* [Brent's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
-* [Newt-Safe](https://github.com/osveliz/numerical-veliz/wiki/NewtSafe)
-* [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal)
 * [Fixed Point Iteration](https://github.com/osveliz/numerical-veliz/wiki/Fixed-Point-Iteration)
-* [Wegstein's Method](https://github.com/osveliz/numerical-veliz/wiki/Wegstein's-Method)
 * [Aitken's Δ² Method](https://github.com/osveliz/numerical-veliz/wiki/Steffensen's-Method)
 * [Steffensen's Method](https://github.com/osveliz/numerical-veliz/wiki/Steffensen's-Method)
+* [Wegstein's Method](https://github.com/osveliz/numerical-veliz/wiki/Wegstein's-Method)
+* [Newton's Method](https://github.com/osveliz/numerical-veliz/wiki/NewtSafe)
+* [Newton's Method Convergence Interval](https://github.com/osveliz/numerical-veliz/wiki/Newton's-Method-Interval-of-Convergence)
+* [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal)
 * [Horner's Method](https://github.com/osveliz/numerical-veliz/wiki/Horner's-Method)
+* [Secant Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
+* [Inverse Quadratic Interpolation](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
+* [Muller's Method](https://github.com/osveliz/numerical-veliz/wiki/Muller's-Method)
+### Hybrid Root-Finding
+* [Dekker's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
+* [Brent's Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
+* [Newt-Safe](https://github.com/osveliz/numerical-veliz/wiki/NewtSafe)
+## Eigenvalues
 * [Power Method](https://github.com/osveliz/numerical-veliz/wiki/Power-Method)
 * [Inverse Power Method](https://github.com/osveliz/numerical-veliz/wiki/Power-Method)
 * [Rayleigh Quotient](https://github.com/osveliz/numerical-veliz/wiki/Power-Method)
+## Systems of Equations
+* [Fixed Point Iteration](https://github.com/osveliz/numerical-veliz/wiki/Fixed-Point-Iteration) for Nonlinear Systems
+* [Generalized Aitken-Steffensen](https://github.com/osveliz/numerical-veliz/wiki/Steffensen's-Method)
 
-These examples are written in various languages such as C, Python, Haskell, SML/NJ, Julia, Ada, OCaml, Kotlin, gnuplot, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language and that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials.
+These examples are written in various languages such as C, Python, Haskell, SML/NJ, Julia, Ada, Rust, OCaml, Kotlin, gnuplot, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language and that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials.

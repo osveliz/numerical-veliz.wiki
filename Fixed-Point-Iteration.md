@@ -1,3 +1,4 @@
+A playlist of all videos related to Fixed Point Iteration can be found [here](https://www.youtube.com/watch?v=OLqdJMjzib8&list=PLb0Tx2oJWuYJJ0iS9W5xROWE1maHCZJr0)
 # Roots of a Function
 There are two videos covering Fixed Point Iteration for finding the root of a single equation. The [Original](https://youtu.be/OLqdJMjzib8) and the [Q&A](https://youtu.be/FyCviw2ZA2o). The topic is also expanded upon in [Steffensen's Method with Aitken's Δ²](https://youtu.be/BTYTj0r5PZE) (code: [here](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/Steffensen.sml) documentation: [here](https://github.com/osveliz/numerical-veliz/wiki/Steffensen's-Method)) and [Wegstein's Method](https://youtu.be/T_6mR6rJXQQ) (code: [here](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/Wegstein.kt) documentation: [here](https://github.com/osveliz/numerical-veliz/wiki/Wegstein's-Method)).
 

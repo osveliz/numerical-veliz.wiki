@@ -27,3 +27,5 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 ## Systems of Equations
 * [Fixed Point Iteration](https://github.com/osveliz/numerical-veliz/wiki/Fixed-Point-Iteration) for Nonlinear Systems
 * [Generalized Aitken-Steffensen](https://github.com/osveliz/numerical-veliz/wiki/Steffensen's-Method)
+* [Durand-Kerner Method](https://github.com/osveliz/numerical-veliz/wiki/Simultaneous-Polynomial-Rootfinding)
+* [Aberth-Ehrlich](https://github.com/osveliz/numerical-veliz/wiki/Simultaneous-Polynomial-Rootfinding)

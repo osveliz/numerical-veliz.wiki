@@ -41,8 +41,8 @@ Of the two images below the first is created using the provided code normally bu
 ![z^3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/zcube1.png)
 ![ColoredRoots](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/RGB.png)
 
-Alter the ending condition of `abs(p(z)) < 0.0000001` to `abs(z - solution) < 0.0000001` where `solution` is a root of the polynomial such as `solution = {-0.5,0} - sqrt(3)/2*{0,1}` which would create the following images:
+Change the palette to gray using `set palette gray`. Then alter the ending condition of `abs(p(z)) < 0.0000001` to `abs(z - solution) < 0.0000001` where `solution` is a root of the polynomial such as `solution = {-0.5,0} - sqrt(3)/2*{0,1}` which would create the following images:
 ![-halfsqrtthreeover2](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/-p5s3o2.png)
 ![equalone](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/1.png)
 ![-half-sqrtthreeover2](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/-p5-s3o2.png)
-Then remove the background and recolor using your favorite photo editor such as [Paint.NET](https://www.getpaint.net/).
+Then remove the background, recolor, and combine using your favorite photo editor such as [Paint.NET](https://www.getpaint.net/).

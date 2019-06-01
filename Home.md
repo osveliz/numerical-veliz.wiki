@@ -11,7 +11,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Wegstein's Method](https://github.com/osveliz/numerical-veliz/wiki/Wegstein's-Method)
 * [Newton's Method](https://github.com/osveliz/numerical-veliz/wiki/NewtSafe)
 * [Newton's Method Convergence Interval](https://github.com/osveliz/numerical-veliz/wiki/Newton's-Method-Interval-of-Convergence)
-* [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal)
+* [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal) / [Complex Plots](https://github.com/osveliz/numerical-veliz/wiki/Complex-Plots)
 * [Horner's Method](https://github.com/osveliz/numerical-veliz/wiki/Horner's-Method)
 * [Secant Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Inverse Quadratic Interpolation](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)

@@ -1,10 +1,10 @@
 The video covering Newton Fractals can be found here [https://youtu.be/MWD2A0Vg2V0](https://youtu.be/MWD2A0Vg2V0)
 
-Code to generate these fractals is given in [NewtonFractal.plt](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/NewtonFractal.plt) written in gnuplot. To run the program have gunuplot installed ([gnuplot.info](http://www.gnuplot.info/)) then type `gunuplot NewtonFractal.plt` in the terminal in the directory where NewtonFractal.plt is saved. Alternatively open the gnuplot app then go to File > Open and select the NewtonFractal.plt file, or from gnuplot `cd` to correct directory and then type `load 'NewtonFractal.plt'`. The fractal will be generated and stored in NewtonFractal.png and can take a while depending on the number of iterations, function complexity, and resolution. You can edit the .plt file using any text editor though I would recommend [VS Code](https://code.visualstudio.com/) with the gnuplot syntax highlighting extension.
+Code to generate these fractals is given in [NewtonFractal.plt](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/NewtonFractal.plt) written in gnuplot. To run the program have gnuplot installed ([gnuplot.info](http://www.gnuplot.info/)) then type `gnuplot NewtonFractal.plt` in the terminal in the directory where NewtonFractal.plt is saved. Alternatively, open the gnuplot app then go to File > Open and select the NewtonFractal.plt file, or from gnuplot `cd` to correct directory and then type `load 'NewtonFractal.plt'`. The fractal will be generated and stored in NewtonFractal.png and can take a while depending on the number of iterations, function complexity, and resolution. You can edit the .plt file using any text editor though I would recommend [VS Code](https://code.visualstudio.com/) with the gnuplot syntax highlighting extension.
 
 The following fractals were created using the following functions and settings normally centered at 0 + 0i with r of 2 and a 16:9 ratio. 
 
-# sin(z)
+## sin(z)
 ```
 centerx = pi / 2
 centeri = 0
@@ -14,14 +14,14 @@ p(z) = sin(z)
 dp(z) = cos(z)
 ```
 ![sin(z)](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/sin3.png)
-# z<sup>8</sup>+15z<sup>4</sup>-16
+## z<sup>8</sup>+15z<sup>4</sup>-16
 ```
 a = {1,0} #1+0*i
 p(z) = z**8 + 15*z**4 - 16
 dp(z) = 8*z**7 + 60*z**3
 ```
 ![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z8-1.png)
-# z<sup>3</sup> - 1
+## z<sup>3</sup> - 1
 ```
 a = {.25,.25} #1/4+i/4
 p(z) = z**3 - 1
@@ -34,3 +34,12 @@ Complex numbers like 0 + i are defined in gnuplot like `{0,1}` and can be used i
 Reference links:
 * Numerical Recipes [http://numerical.recipes/](http://numerical.recipes/)
 * Wikipedia: Newton Fractal [https://en.wikipedia.org/wiki/Newton_fractal](https://en.wikipedia.org/wiki/Newton_fractal)
+
+# Coloring by Roots
+![ColoredRoots](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/RGB.png)
+
+Alter the ending condition of `abs(p(z)) < 0.0000001` to `abs(z - solution) < 0.0000001` where `solution` is a root of the polynomial such as `solution = {-0.5,0} - sqrt(3)/2*{0,1}` which would create the following images:
+![-halfsqrtthreeover2](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/-p5s3o2.png)
+![equalone](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/1.png)
+![-half-sqrtthreeover2](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/-p5-s3o2.png)
+Then remove the background and recolor using your favorite photo editor such as [Paint.NET](https://www.getpaint.net/).

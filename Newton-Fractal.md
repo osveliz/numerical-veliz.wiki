@@ -36,11 +36,17 @@ Reference links:
 * Wikipedia: Newton Fractal [https://en.wikipedia.org/wiki/Newton_fractal](https://en.wikipedia.org/wiki/Newton_fractal)
 
 # Coloring by Roots
-## z<sup>3</sup> - 1
-Of the two images below the first is created using the provided code normally but you can create the second image with additional work.
-![z^3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/zcube1.png)
-![ColoredRoots](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/RGB.png)
+Of the two contrasting images below the first is created using the provided code but you can create the second image with additional work.
 
+## z<sup>3</sup> - 1
+![z^3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/zcube1.png)
+![Colored Roots](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/RGB.png)
+
+## z<sup>8</sup>+15z<sup>4</sup>-16
+![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z8-1.png)
+![Colored Roots](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z8/z8.png)
+
+## Instructions
 Change the palette to gray using `set palette gray`. Then alter the ending condition of `abs(p(z)) < 0.0000001` to `abs(z - solution) < 0.0000001` where `solution` is a root of the polynomial such as `solution = {-0.5,0} - sqrt(3)/2*{0,1}` which would create the following images:
 ![-halfsqrtthreeover2](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/-p5s3o2.png)
 ![equalone](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/1.png)

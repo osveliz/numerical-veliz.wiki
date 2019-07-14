@@ -1,6 +1,8 @@
 # Welcome to the numerical-veliz wiki!
 
-These programs are examples for Numerical Analysis tutorial videos created by Oscar Veliz [https://www.youtube.com/OscarVeliz](https://www.youtube.com/OscarVeliz). They are written in numerous languages such as C, Python, Haskell, SML/NJ, Julia, Ada, Rust, OCaml, Go, Kotlin, gnuplot, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language; that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials. The topics so far include:
+[![MIT license](http://img.shields.io/badge/license-MIT-brightgreen.svg)](http://opensource.org/licenses/MIT)
+
+These programs are examples for Numerical Analysis tutorial videos created by Oscar Veliz [https://www.youtube.com/OscarVeliz](https://www.youtube.com/OscarVeliz). They are written in numerous languages such as C, Python, Haskell, SML/NJ, Julia, Ada, Rust, OCaml, Go, Kotlin, Perl, gnuplot, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language; that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials. The topics so far include:
 
 ## Root-Finding
 * [Bisection Method](https://github.com/osveliz/numerical-veliz/wiki/False-Position-Method---Regula-Falsi)
@@ -13,6 +15,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Newton's Method Convergence Interval](https://github.com/osveliz/numerical-veliz/wiki/Newton's-Method-Interval-of-Convergence)
 * [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal) / [Complex Plots](https://github.com/osveliz/numerical-veliz/wiki/Complex-Plots)
 * [Horner's Method](https://github.com/osveliz/numerical-veliz/wiki/Horner's-Method)
+* [Laguerre's Method](https://github.com/osveliz/numerical-veliz/wiki/Laguerre's-Method) / [Laguerre Fractal](https://github.com/osveliz/numerical-veliz/wiki/Laguerre's-Method)
 * [Secant Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Inverse Quadratic Interpolation](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Muller's Method](https://github.com/osveliz/numerical-veliz/wiki/Muller's-Method)

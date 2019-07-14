@@ -1,0 +1,48 @@
+[![Laguerre's Method video](https://img.youtube.com/vi/blOARV4lnIM/0.jpg)](https://youtu.be/blOARV4lnIM)
+
+The video covering Laguerre's Method can be found here [https://youtu.be/blOARV4lnIM](https://youtu.be/blOARV4lnIM). Example code is provided written in [Perl](https://www.perl.org/) and can be found at [Laguerre.pl](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/Laguerre.pl). You can run the program locally by typing `perl Laguerre.pl` or run the program online using CodingGround.
+
+Reference links:
+* "Racines d'une Équation Algébrique" by Laguerre https://babel.hathitrust.org/cgi/pt?id=miun.aan9493.0001.001&view=1up&seq=103
+* "On Laguerre's Method" by K. A. Redish https://www.tandfonline.com/doi/abs/10.1080/0020739740050112
+
+
+# Laguerre's Fractals
+Code to generate these fractals is given in [LaguerreFractal.plt](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/LaguerreFractal.plt) written in gnuplot. To run the program have gnuplot installed ([gnuplot.info](http://www.gnuplot.info/)) then type `gnuplot LaguerreFractal.plt` in the terminal in the directory where LaguerreFractal.plt is saved. Alternatively, open the gnuplot app then go to File > Open and select the LaguerreFractal.plt file, or from gnuplot `cd` to correct directory and then type `load 'LaguerreFractal.plt'`. The fractal will be generated and stored in LaguerreFractal.png and can take a while depending on the resolution. You can edit the .plt file using any text editor though I would recommend [VS Code](https://code.visualstudio.com/) with the gnuplot syntax highlighting extension.
+
+The following fractals were created using the following functions and settings normally centered at 0 + 0i with r of 2 and a 16:9 ratio. 
+
+## z<sup>3</sup>-1
+```
+a = {1,0} #1+0*i
+p(z) = z**3-1
+dp(z) = 3*z**2
+ddp(z) = 6*z
+deg = 3
+```
+![z^3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/LaguerreFractal/z3-1.png)
+```
+a = {.5,0}
+```
+![z^3-1half](https://github.com/osveliz/numerical-veliz/blob/master/photos/LaguerreFractal/z3-1half.png)
+```
+a = {.5,.5}
+```
+![z^3-1halfhalfi](https://github.com/osveliz/numerical-veliz/blob/master/photos/LaguerreFractal/z3-1halfhalfi.png)
+## z<sup>8</sup>+15z<sup>4</sup>-16
+```
+a = {1,0} #1+0*i
+p(z) = z**8 + 15*z**4 - 16
+dp(z) = 8*z**7 + 60*z**3
+ddp(z) = 56*z**6 + 180*z**2
+deg = 8
+```
+![z^8+15z^4-16](https://github.com/osveliz/numerical-veliz/blob/master/photos/LaguerreFractal/z8+15z4-16.png)
+```
+a = {.5,0}
+```
+![z^8+15z^4-16half](https://github.com/osveliz/numerical-veliz/blob/master/photos/LaguerreFractal/z8+15z4-16half.png)
+```
+a = {.5,.5}
+```
+![z^8+15z^4-16halfhalfi](https://github.com/osveliz/numerical-veliz/blob/master/photos/LaguerreFractal/z8+15z4-16halfhalfi.png)

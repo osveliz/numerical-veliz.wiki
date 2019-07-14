@@ -21,6 +21,10 @@ p(z) = z**8 + 15*z**4 - 16
 dp(z) = 8*z**7 + 60*z**3
 ```
 ![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z8-1.png)
+```
+a = {.5,.5}
+```
+![z^8-15z^4+16halfhalfi](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z8+15z4-16halfhalfi.png)
 ## z<sup>3</sup> - 1
 ```
 a = {.25,.25} #1/4+i/4

@@ -4,16 +4,19 @@ The video covering Newton Fractals can be found here [https://youtu.be/MWD2A0Vg2
 
 The following fractals were created using the following functions and settings normally centered at 0 + 0i with r of 2 and a 16:9 ratio. 
 
-## sin(z)
+## z<sup>3</sup> - 1
 ```
-centerx = pi / 2
-centeri = 0
-r = .05
 a = {1,0} #1+0*i
-p(z) = sin(z)
-dp(z) = cos(z)
+p(z) = z**3 - 1
+dp(z) = 3*z**2
 ```
-![sin(z)](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/sin3.png)
+![z^3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/zcube1.png)
+
+```
+a = {.25,.25} #1/4+i/4
+```
+![z^3-1,a=.25+.25i](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/zcube6.png)
+
 ## z<sup>8</sup>+15z<sup>4</sup>-16
 ```
 a = {1,0} #1+0*i
@@ -25,13 +28,21 @@ dp(z) = 8*z**7 + 60*z**3
 a = {.5,.5}
 ```
 ![z^8-15z^4+16halfhalfi](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z8+15z4-16halfhalfi.png)
-## z<sup>3</sup> - 1
+
+## sin(z)
 ```
-a = {.25,.25} #1/4+i/4
-p(z) = z**3 - 1
-dp(z) = 3*z**2
+a = {1,0} #1+0*i
+p(z) = sin(z)
+dp(z) = cos(z)
 ```
-![z^3-1,a=.25+.25i](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/zcube6.png)
+![sin(z)](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/sin1.png)
+
+```
+centerx = pi / 2
+centeri = 0
+r = .05
+```
+![sin(z)-zoom](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/sin3.png)
 
 Complex numbers like 0 + i are defined in gnuplot like `{0,1}` and can be used in normal operations such as multiplication and addition as well as in functions like sin and abs. Examples of and documentation on color palettes can be found at [pm3dcolors](http://gnuplot.sourceforge.net/demo/pm3dcolors.html). The complete gnuplot documentation can be found at [gnuplot.info/documentation.html](http://www.gnuplot.info/documentation.html) or by typing `help` from inside gnuplot.
 

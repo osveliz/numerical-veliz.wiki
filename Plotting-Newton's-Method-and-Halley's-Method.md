@@ -33,3 +33,4 @@ fp2 <- function(x) 6*x-2
 ![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/x^2-x-1.svg)
 ![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/x^3-x^2-x-1.svg)
 ![interval](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/basic_interval.svg)
+![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/arctan_interval.svg)

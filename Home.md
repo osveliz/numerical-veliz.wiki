@@ -17,6 +17,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Horner's Method](https://github.com/osveliz/numerical-veliz/wiki/Horner's-Method)
 * [Laguerre's Method](https://github.com/osveliz/numerical-veliz/wiki/Laguerre's-Method) / [Laguerre Fractal](https://github.com/osveliz/numerical-veliz/wiki/Laguerre's-Method)
 * [Halley's Method](https://github.com/osveliz/numerical-veliz/wiki/Plotting-Newton's-Method-and-Halley's-Method)
+* [Halley Fractal](https://github.com/osveliz/numerical-veliz/wiki/Halley-Fractal)
 * [Secant Method](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Inverse Quadratic Interpolation](https://github.com/osveliz/numerical-veliz/wiki/Brent's-Method)
 * [Muller's Method](https://github.com/osveliz/numerical-veliz/wiki/Muller's-Method)

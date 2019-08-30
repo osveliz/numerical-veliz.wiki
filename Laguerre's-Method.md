@@ -51,7 +51,7 @@ r = .15
 ```
 ![z^8+15z^4-16halfhalfizoom](https://github.com/osveliz/numerical-veliz/blob/master/photos/LaguerreFractal/z8+15z4-16(zoom).png)
 # Coloring by Root
-See documentation from Newton Fractal and apply the same approach
+See documentation for [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal) and apply the same approach.
 ## z<sup>3</sup>-1
 ![z^3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/LaguerreFractal/z3-1(color).png)
 ## z<sup>8</sup>+15z<sup>4</sup>-16

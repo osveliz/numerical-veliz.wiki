@@ -61,3 +61,16 @@ ddp(z) = -sin(z)
 See [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal) documentation for details on how to isolate the portion that converges on a single root. Then use your favorite photo editor to remove the backgrounds, recolor, and then combine.
 ![z3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyFractal/z3-1(color).png)
 ![z8+15z4-16](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyFractal/z8+15z4-16(color).png)
+
+# Reference Links
+* [On the Geometry of Halley's Method](https://www.jstor.org/stable/2975033)
+* [Halley's Method (Latin)](https://royalsocietypublishing.org/doi/abs/10.1098/rstl.1694.0029)
+* [Halley's Method (English)](https://biodiversitylibrary.org/page/23266907)
+* [Thomas Fantet de Lagny (French)](https://nubis.univ-paris1.fr/ark%3A/15733/3415#?c=0&m=0&s=0&cv=0&xywh=-312%2C-140%2C2406%2C2799)
+* [Raphson's Book](https://archive.org/details/bub_gb_4nlbAAAAQAAJ/page/n5)
+* [A Synopsis of the Astronomy of Comets (English)](https://library.si.edu/digital-library/book/synopsisofastron00hall)
+* [A Synopsis of the Astronomy of Comets (Latin)](https://www.jstor.org/stable/102980)
+* [Principia (English)](https://openlibrary.org/books/OL7089085M/Newton%27s_Principia)
+* [Principia (Latin)](https://www.loc.gov/item/28020872)
+* [Brook Taylor and the method of increments](https://link.springer.com/article/10.1007/BF00329903)
+* [Royal Society Charter](http://ttp.royalsociety.org/ttp/ttp.html?id=c627ecf4-22aa-4e4f-8919-c6a514f441aa&type=book)

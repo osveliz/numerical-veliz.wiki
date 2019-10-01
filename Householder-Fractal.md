@@ -1,6 +1,6 @@
 [![Householder Fractal video](https://img.youtube.com/vi/F9DFewL0mho/0.jpg)](https://youtu.be/F9DFewL0mho)
 
-See [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal) documentation.
+For Householder's Method documentation visit [here](https://github.com/osveliz/numerical-veliz/wiki/Householder's-Method). See [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal) for additional fractal information.
 
 The video covering Householder Fractals can be found here [https://youtu.be/F9DFewL0mho](https://youtu.be/F9DFewL0mho). Code to generate these fractals is given in [HouseholderFractal.plt](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/HouseholderFractal.plt) written in gnuplot. To run the program have gnuplot installed ([gnuplot.info](http://www.gnuplot.info/)) then type `gnuplot HouseholderFractal.plt` in the terminal in the directory where HouseholderFractal.plt is saved. Alternatively, open the gnuplot app then go to File > Open and select the HouseholderFractal.plt file, or from gnuplot `cd` to correct directory and then type `load 'HouseholderFractal.plt'`. The fractal will be generated and stored in HouseholderFractal.png and can take a while depending on the number of iterations, function complexity, and resolution. You can edit the .plt file using any text editor though I would recommend [VS Code](https://code.visualstudio.com/) with the gnuplot syntax highlighting extension.
 

@@ -29,7 +29,7 @@ dddp(z) = 336*z**5 + 360*z
 ![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/z8+15z4-16.png)
 `a = 0.5`
 ![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/z8+15z4-16half.png)
-`a = {0.5,0.5}`
+`a = complex(0.5,0.5)`
 ![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/z8+15z4-16halfhalfi.png)
 `r = .1`
 ![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/z8+15z4-16zoom1.png)
@@ -52,7 +52,7 @@ dddp(z) = (8*z**2)/((z**2+1)**3) - 2/((z**2+1)**2)
 ![arctan](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/arctan.png)
 `a = 0.5`
 ![arctan](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/arctanhalf.png)
-`a = {0.5,0.5}`
+`a = complex(0.5,0.5)`
 ![arctan](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/arctanhalfhalfi.png)
 ## sin(z)
 ```
@@ -64,7 +64,7 @@ dddp(z) = -cos(z)
 ![sin](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/sinz.png)
 `a = 0.5`
 ![sin](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/sinzhalf.png)
-`a = {0.5,0.5}`
+`a = complex(0.5,0.5)`
 ![sin](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/sinzhalfhalfi.png)
 # Colored Roots
 See [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal) documentation for details on how to isolate the portion that converges on a single root. Then use your favorite photo editor to remove the backgrounds, recolor, and then combine.

@@ -1,11 +1,11 @@
 [![Householder's Method video](https://img.youtube.com/vi/F9DFewL0mho/0.jpg)](https://youtu.be/F9DFewL0mho)
 
-The video covering Householder's Method can be found at [https://youtu.be/F9DFewL0mho](https://youtu.be/F9DFewL0mho). Example code is given in [Householder.m](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/Householder.m) file, written in GNU Octave. You can run the program online from [CodingGround](https://www.tutorialspoint.com/execute_matlab_online.php). To run the program locally have Octave installed ([https://www.gnu.org/software/octave/](https://www.gnu.org/software/octave/)) then type `octave --no-gui Householder.m` in the terminal in the directory where Householder.m is saved.
+The video covering Householder's Method can be found at [https://youtu.be/F9DFewL0mho](https://youtu.be/F9DFewL0mho). Example code is given in [Householder.m](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/Householder.m) file, written in GNU Octave. You can run the program online from [CodingGround](https://www.tutorialspoint.com/execute_matlab_online.php). To run the program locally have Octave installed ([https://www.gnu.org/software/octave/](https://www.gnu.org/software/octave/)) then type `octave --no-gui Householder.m` in the terminal in the directory where Householder.m is saved or run it from within the Octave application by typing the command `Householder`.
 
-To change the function being solved update the instruction `func = "x^8 + 15*x^4 - 16"` to whatever function (represented as a string) that you want to solve. For Householder Fractal documentation visit [insert link](https://github.com/osveliz/numerical-veliz/wiki)
+To change the function being solved update the instruction `func = "x^8 + 15*x^4 - 16"` to any desired function (represented as a string). For Householder Fractal documentation visit [here](https://github.com/osveliz/numerical-veliz/wiki/Householder-Fractal).
 
-## Special Installation instructions
-You may also need to install Python and SymPy which can be done by running the command `pip install sympy` once Python is installed. Then from within Octave install the symbolic package using the command `pkg install -forge symbolic` then to check that it installed correctly run the command `pkg load symbolic`. You should only need to install SymPy and the symbolic package once.
+## Special Installation Instructions
+You may also need to install Python and SymPy which can be done by running the command `pip install sympy` once Python is installed. Then from within Octave install the symbolic package using the command `pkg install -forge symbolic`. To check that it installed correctly run the command `pkg load symbolic`. You should only need to install SymPy and the symbolic package once.
 
 Reference links:
 * Householder's book [https://archive.org/details/principlesofnume030218mbp/page/n143](https://archive.org/details/principlesofnume030218mbp/page/n143)

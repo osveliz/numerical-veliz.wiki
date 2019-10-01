@@ -16,7 +16,7 @@ dddp(z) = 6
 ![z^3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/z3-1.png)
 `a = 0.5`
 ![z^3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/z3-1half.png)
-`a = {0.5,0.5}`
+`a = complex(0.5,0.5)`
 ![z^3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/HouseholderFractal/z3-1halfhalfi.png)
 
 ## z<sup>8</sup>+15z<sup>4</sup>-16

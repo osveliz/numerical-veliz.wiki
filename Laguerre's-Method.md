@@ -3,8 +3,9 @@
 The video covering Laguerre's Method can be found here [https://youtu.be/blOARV4lnIM](https://youtu.be/blOARV4lnIM). Example code is provided written in [Perl](https://www.perl.org/) and can be found at [Laguerre.pl](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/Laguerre.pl). You can run the program locally by typing `perl Laguerre.pl` or run the program online using [CodingGround](http://tpcg.io/b5pGau).
 
 Reference links:
-* "Racines d'une Équation Algébrique" by Laguerre https://babel.hathitrust.org/cgi/pt?id=miun.aan9493.0001.001&view=1up&seq=103
-* "On Laguerre's Method" by K. A. Redish https://www.tandfonline.com/doi/abs/10.1080/0020739740050112
+* "Racines d'une Équation Algébrique" by Laguerre [Hathi Trust Digital Library](https://babel.hathitrust.org/cgi/pt?id=miun.aan9493.0001.001&view=1up&seq=103)
+* "On Laguerre's Method" by K. A. Redish [Taylor & Francis Online](https://www.tandfonline.com/doi/abs/10.1080/0020739740050112)
+* "Numerical Methods That Work" by Forman S. Acton [https://books.google.com](https://books.google.com/books?id=cGnSMGSE5Y4C&lpg=PP1&pg=PA187#v=onepage&q&f=false)
 
 
 # Laguerre's Fractals

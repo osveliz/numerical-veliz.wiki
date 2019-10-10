@@ -11,3 +11,8 @@ Reference links:
 [![Generalized Aitken-Steffensen Method video](https://img.youtube.com/vi/-x9_fSNrX3w/0.jpg)](https://youtu.be/-x9_fSNrX3w)
 
 The video showing how to derive generalized Aitken's Δ² Method and generalized Steffensen's Method can be found [here](https://youtu.be/-x9_fSNrX3w). The [code](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/FixedPointAitkenSteffensen.rs) and [documentation](https://github.com/osveliz/numerical-veliz/wiki/Fixed-Point-Iteration) are given along with Fixed Point Iteration for Nonlinear Systems of Equations.
+
+Reference Links:
+* Peter Henrici "Elements of Numerical Analysis" [https://archive.org/details/ElementsOfNumericalAnalysis/page/n65](https://archive.org/details/ElementsOfNumericalAnalysis/page/n65)
+* Tatsuo Noda "The Steffensen Iteration Method for Systems of Nonlinear Equations" [https://projecteuclid.org/euclid.pja/1195515278 ](https://projecteuclid.org/euclid.pja/1195515278) [https://projecteuclid.org/euclid.pja/1195513725](https://projecteuclid.org/euclid.pja/1195513725) [https://projecteuclid.org/euclid.pja/1195514312](https://projecteuclid.org/euclid.pja/1195514312)
+* Yves Nievergelt "Aitken's and Steffensen's Accelerations in Several Variables" [https://link.springer.com/article/10.1007/BF01385782](https://link.springer.com/article/10.1007/BF01385782)

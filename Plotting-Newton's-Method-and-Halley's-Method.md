@@ -24,7 +24,7 @@ fp2 <- function(x) 2
 ```
 name <- "x^3-x^2-x-1"
 f <- function(x) x^3-x^2-x-1
-fp <- function(x) 3*x^2-2*x
+fp <- function(x) 3*x^2-2*x-1
 fp2 <- function(x) 6*x-2
 ```
 ![converging](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/newton_converge.svg)

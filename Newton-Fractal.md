@@ -67,3 +67,9 @@ Change the palette to gray using `set palette gray`. Then alter the ending condi
 ![equalone](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/1.png)
 ![-half-sqrtthreeover2](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/z3/-p5-s3o2.png)
 Then remove the background, recolor, and combine using your favorite photo editor such as [Paint.NET](https://www.getpaint.net/).
+
+## Correction to Video
+[![Video Mistakes and How to Fix Them](https://img.youtube.com/vi/4jw0cjddmB8/0.jpg)](https://youtu.be/4jw0cjddmB8)
+
+The derivative of the arctangent in the Newton Fractal video is incorrect however this is error only exists in the slides, not in the numerical examples and fractal images.
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4jw0cjddmB8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

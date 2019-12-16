@@ -6,3 +6,8 @@ Reference links:
 * Marc Spiegelman [https://www.ldeo.columbia.edu/~mspieg/e4300/BlankPDFs/Lecture06_blank.pdf](https://www.ldeo.columbia.edu/~mspieg/e4300/BlankPDFs/Lecture06_blank.pdf)
 * rtsafe from Numerical Recipes [http://numerical.recipes/](http://numerical.recipes/)
 * Numerical Methods That Work by Forman S. Acton [https://books.google.com/books?id=cGnSMGSE5Y4C&lpg=PA41&pg=PA51#v=onepage&q&f=false](https://books.google.com/books?id=cGnSMGSE5Y4C&lpg=PA41&pg=PA51#v=onepage&q&f=false)
+
+## Correction to Video
+[![Video Mistakes and How to Fix Them](https://img.youtube.com/vi/4jw0cjddmB8/0.jpg)](https://youtu.be/4jw0cjddmB8)
+
+The bracket shrinking condition used in Numerical Recipies does not match the one used in the video and example code. A discussion on the differences can be found in the Video Mistakes video.

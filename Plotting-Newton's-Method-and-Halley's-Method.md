@@ -35,3 +35,8 @@ fp2 <- function(x) 6*x-2
 ![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/x^3-x^2-x-1.svg)
 ![interval](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/basic_interval.svg)
 ![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/arctan_interval.svg)
+
+## Correction to Video
+[![Video Mistakes and How to Fix Them](https://img.youtube.com/vi/4jw0cjddmB8/0.jpg)](https://youtu.be/4jw0cjddmB8)
+
+There was an error in one example used in the Halley's Method video. This has been fixed.

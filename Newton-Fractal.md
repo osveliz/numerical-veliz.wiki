@@ -71,4 +71,4 @@ Then remove the background, recolor, and combine using your favorite photo edito
 ## Correction to Video
 [![Video Mistakes and How to Fix Them](https://img.youtube.com/vi/4jw0cjddmB8/0.jpg)](https://youtu.be/4jw0cjddmB8)
 
-The derivative of the arctangent in the Newton Fractal video is incorrect however this is error only exists in the slides, not in the numerical examples and fractal images.
+The derivative of the arctangent in the Newton Fractal video is incorrect however this error is only in the slides not in the numerical examples and fractal images.

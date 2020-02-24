@@ -40,4 +40,4 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Durand-Kerner Method](Simultaneous-Polynomial-Rootfinding)
 * [Aberth-Ehrlich](Simultaneous-Polynomial-Rootfinding)
 ## Series
-*[Taylor Series](Taylor-Series)
+* [Taylor Series](Taylor-Series)

@@ -41,3 +41,4 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Aberth-Ehrlich](Simultaneous-Polynomial-Rootfinding)
 ## Series
 * [Taylor Series](Taylor-Series)
+* [Machin-like formula](Machin-like-formula)

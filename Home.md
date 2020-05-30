@@ -39,6 +39,9 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Generalized Aitken-Steffensen](Steffensen's-Method)
 * [Durand-Kerner Method](Simultaneous-Polynomial-Rootfinding)
 * [Aberth-Ehrlich](Simultaneous-Polynomial-Rootfinding)
+## Minimization
+* [Ternary Search](Interval-based-Minimization)
+* [Dichotomous Search](Interval-based-Minimization)
 ## Series
 * [Taylor Series](Taylor-Series)
 * [Machin-like formula](Computing-π) for π

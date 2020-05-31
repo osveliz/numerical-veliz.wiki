@@ -4,9 +4,9 @@ The video for Ternary Search can be found [here](https://youtu.be/7h86n97naH4) a
 
 To install locally using the command `sudo apt install fp-compiler` or `sudo apt install fp-compiler-3.0.0`. To compile the program navigate to the directory where TernDichFibGold.pas is saved then use the command `fpc TernDichFibGold.pas`, then type `./TernDichFibGold` to run.
 
-### Reference
-[Algorithms for Minimization without Derivatives](https://maths-people.anu.edu.au/~brent/pub/pub011.html) by Richard P. Brent
-[Optimum Seeking Methods](https://archive.org/details/optimumseekingme00wild) by Douglass Wilde 
+Reference links:
+* [Algorithms for Minimization without Derivatives](https://maths-people.anu.edu.au/~brent/pub/pub011.html) by Richard P. Brent
+* [Optimum Seeking Methods](https://archive.org/details/optimumseekingme00wild) by Douglass Wilde 
 
 ### Coming Soon
 Fibonacci Search and Golden-section Search

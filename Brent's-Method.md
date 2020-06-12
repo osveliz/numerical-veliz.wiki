@@ -9,3 +9,4 @@ Reference links:
 * Brent’s paper [https://academic.oup.com/comjnl/article/14/4/422/325237](https://academic.oup.com/comjnl/article/14/4/422/325237)
 * Knuth’s paper [https://dl.acm.org/citation.cfm?doid=361532.361538](https://dl.acm.org/citation.cfm?doid=361532.361538)
 * Cleve’s Corner George Forsythe [https://blogs.mathworks.com/cleve/2013/01/07/george-forsythe/](https://blogs.mathworks.com/cleve/2013/01/07/george-forsythe/)
+* Code written by Richard Brent [zeroin.f](http://www.netlib.org/go/)

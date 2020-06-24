@@ -1,6 +1,6 @@
 [![Ternary Search video](https://img.youtube.com/vi/7h86n97naH4/0.jpg)](https://youtu.be/7h86n97naH4)
 [![Dichotomous Search video](https://img.youtube.com/vi/n_zefNBfhSM/0.jpg)](https://youtu.be/n_zefNBfhSM)
-
+[![Fibonacci Search video](https://img.youtube.com/vi/GAafWFRGP7k/0.jpg)](https://youtu.be/GAafWFRGP7k)
 
 The video for Ternary Search can be found [here](https://youtu.be/7h86n97naH4), Dichotomous Search [here](https://youtu.be/n_zefNBfhSM), and Fibonacci Search [here](https://youtu.be/GAafWFRGP7k). The [code](https://github.com/osveliz/numerical-veliz/blob/master/src/minimization/TernDichFibGold.pas) is written in [Free Pascal](https://www.freepascal.org/) and can be run online via [CodingGround](http://tpcg.io/gcAwOdJT).
 

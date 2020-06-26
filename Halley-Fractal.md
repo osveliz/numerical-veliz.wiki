@@ -74,3 +74,8 @@ See [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Frac
 * [Principia (Latin)](https://www.loc.gov/item/28020872)
 * [Brook Taylor and the method of increments](https://link.springer.com/article/10.1007/BF00329903)
 * [Royal Society Charter](http://ttp.royalsociety.org/ttp/ttp.html?id=c627ecf4-22aa-4e4f-8919-c6a514f441aa&type=book)
+
+## Correction to Video
+[![Video Mistakes and How to Fix Them](https://img.youtube.com/vi/4jw0cjddmB8/0.jpg "Video Mistakes and How to Fix Them")](https://youtu.be/4jw0cjddmB8)
+
+The example at 8:08 had an error with the programming of f'(x). The bug caused the numbers in the table and the plots for that example to be incorrect. There is a separate issue in that example where 2 was written as the input instead of -2. Also there is typo in the name Christopher Wren at 0:46.

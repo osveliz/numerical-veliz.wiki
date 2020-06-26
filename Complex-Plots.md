@@ -1,8 +1,8 @@
 The program to create a heatmap of a function in the complex plane is located [ComplexRoots.plt](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/ComplexRoots.plt). These plots were most notably used in the videos for [Durand-Kerner](https://youtu.be/5JcpOj2KtWc) and [Aberth-Ehrlich](https://youtu.be/XIzCzfMDSzk). The most important value is `max` by default set to 1000. This acts as a normalizing value so all of the magnitudes can be between zero and one which works best for the plotting program. Instructions for installing and using gnuplot can be found in the [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal) documentation. Example images created by this program can be found in [https://github.com/osveliz/numerical-veliz/tree/master/photos/ComplexRoots](https://github.com/osveliz/numerical-veliz/tree/master/photos/ComplexRoots) such as:
 ### z^3 - 1
-![z3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/ComplexRoots/z3-1.png)
+![z3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/ComplexRoots/z3-1.png "z^3-1")
 ### z^8 + 15z^4 - 16
-![z^8+15z^4-16](https://github.com/osveliz/numerical-veliz/blob/master/photos/ComplexRoots/z8%2B15z4-15.png)
+![z^8+15z^4-16](https://github.com/osveliz/numerical-veliz/blob/master/photos/ComplexRoots/z8%2B15z4-15.png "z^8+15z^4-16")
 
 To see the color box legend, remove the line `unset colorbox`, change `set size 1, 1` to `set size square`, and change the output size to 4k using `set terminal pngcairo size 3840, 2160` which creates the following image:
-![square](https://github.com/osveliz/numerical-veliz/blob/master/photos/ComplexRoots/z3-1square.png)
+![square](https://github.com/osveliz/numerical-veliz/blob/master/photos/ComplexRoots/z3-1square.png "z^3-1 heatmap")

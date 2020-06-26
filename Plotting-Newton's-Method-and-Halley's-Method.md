@@ -1,5 +1,5 @@
-[![Newton Convergence video](https://img.youtube.com/vi/zyXRo8Qjj0A/0.jpg)](https://youtu.be/zyXRo8Qjj0A)
-[![Halley's Method video](https://img.youtube.com/vi/3WiVGSy_084/0.jpg)](https://youtu.be/3WiVGSy_084)
+[![Newton Convergence video](https://img.youtube.com/vi/zyXRo8Qjj0A/0.jpg "Newton's Method Interval Video")](https://youtu.be/zyXRo8Qjj0A)
+[![Halley's Method video](https://img.youtube.com/vi/3WiVGSy_084/0.jpg "Halley's Method")](https://youtu.be/3WiVGSy_084)
 
 The video for finding and Convergence for Newton-type methods can be found here [https://youtu.be/zyXRo8Qjj0A](https://youtu.be/zyXRo8Qjj0A). The video for Halley's Method can be found here [https://youtu.be/3WiVGSy_084](https://youtu.be/3WiVGSy_084). Example code is given in the [PlotNewtonHalley.r](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/PlotNewtonHalley.r) file, written in [R](https://www.r-project.org/). It computes and plots iterations of Newton's and Halley's Method and finds the convergence interval.
 
@@ -27,16 +27,16 @@ f <- function(x) x^3-x^2-x-1
 fp <- function(x) 3*x^2-2*x-1
 fp2 <- function(x) 6*x-2
 ```
-![converging](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/newton_converge.svg)
-![diverging](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/newton_diverge.svg)
-![newton_gamma](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/wide_newton.svg)
-![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/arctan.svg)
-![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/x^2-x-1.svg)
-![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/x^3-x^2-x-1.svg)
-![interval](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/basic_interval.svg)
-![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/arctan_interval.svg)
+![converging](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/newton_converge.svg "Converging")
+![diverging](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/newton_diverge.svg "Diverging")
+![newton_gamma](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/wide_newton.svg "Using Gamma")
+![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/arctan.svg "Halley arctan(x)")
+![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/x^2-x-1.svg "Halley x^2-x-1")
+![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/x^3-x^2-x-1.svg "Halley "x^3-x^2-x-1")
+![interval](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonInterval/basic_interval.svg "Newton Interval arctan(x)")
+![halley](https://github.com/osveliz/numerical-veliz/blob/master/photos/HalleyPlot/arctan_interval.svg "Halley Interval arctan(x)")
 
 ## Correction to Video
-[![Video Mistakes and How to Fix Them](https://img.youtube.com/vi/4jw0cjddmB8/0.jpg)](https://youtu.be/4jw0cjddmB8)
+[![Video Mistakes and How to Fix Them](https://img.youtube.com/vi/4jw0cjddmB8/0.jpg "Corrections")](https://youtu.be/4jw0cjddmB8)
 
 There was an error in one example used in the Halley's Method video. This has been fixed.

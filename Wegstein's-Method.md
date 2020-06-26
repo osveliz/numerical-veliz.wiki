@@ -1,4 +1,4 @@
-[![Wegstein's Method video](https://img.youtube.com/vi/T_6mR6rJXQQ/0.jpg)](https://youtu.be/T_6mR6rJXQQ)
+[![Wegstein's Method video](https://img.youtube.com/vi/T_6mR6rJXQQ/0.jpg "Wegstein's Method")](https://youtu.be/T_6mR6rJXQQ)
 
 The primary video covering Wegstein's Method can be found here [https://youtu.be/T_6mR6rJXQQ](https://youtu.be/T_6mR6rJXQQ). It requires knowledge of [Fixed Point Iteration](https://youtu.be/OLqdJMjzib8) and its recommended that you watch the videos on [Steffensen's Method with Aitken's Δ²](https://youtu.be/BTYTj0r5PZE) and [Fixed Point Iteration Q&A](https://youtu.be/FyCviw2ZA2o). The code for Wegstein's method is written in [Kotlin](https://kotlinlang.org/) and can be found in [Wegstein.kt](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/Wegstein.kt).
 

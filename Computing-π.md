@@ -1,4 +1,4 @@
-[![Machin-like formula video](https://img.youtube.com/vi/M_fTdDx8IlY/0.jpg)](https://youtu.be/M_fTdDx8IlY)
+[![Machin-like formula video](https://img.youtube.com/vi/M_fTdDx8IlY/0.jpg "Machin-like formula")](https://youtu.be/M_fTdDx8IlY)
 
 The video covering Machin-like formula can be found at [https://youtu.be/M_fTdDx8IlY](https://youtu.be/M_fTdDx8IlY). Example code is given in [Machin.lsp](), written in CLISP. The code can be run online via [CodingGround](http://tpcg.io/Z1JEVoJf). To run locally have [CLISP](http://clisp.org/) installed then type `clisp Machin.lsp` in the terminal in the directory where Machin.lsp is saved. If you would rather compile it first, use `clisp -c Machin.lsp` then `clisp Machin.fas`.
 

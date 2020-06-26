@@ -1,4 +1,4 @@
-[![Muller's Method video](https://img.youtube.com/vi/XIIEjwtkONc/0.jpg)](https://youtu.be/XIIEjwtkONc)
+[![Muller's Method video](https://img.youtube.com/vi/XIIEjwtkONc/0.jpg "Muller's Method")](https://youtu.be/XIIEjwtkONc)
 
 The video for Muller's Method can be found here [https://youtu.be/XIIEjwtkONc](https://youtu.be/XIIEjwtkONc). Example code is given in the [Muller.py](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/Muller.py) file, written in Python, which finds the roots of the function f(x) = x^3 - x^2 - x - 1 using the starting points 0, 1, and 2. If you would like to alter the starting points change:
 ***

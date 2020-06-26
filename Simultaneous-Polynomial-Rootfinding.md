@@ -1,7 +1,7 @@
 There are multiple methods for finding all of the roots of a polynomial simultaneously. Two of them are Durand-Kerner and Aberth-Ehrlich which for comparison purposes were written in the same program. The language used was Go (Golang) because of its builtin concurrent programming paradigm to allow for parallelization of the solvers. The code for both methods can be found [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/DurandKernerAberthEhrlich.go).
 
 ## Durand-Kerner
-[![Durand-Kerner Method video](https://img.youtube.com/vi/5JcpOj2KtWc/0.jpg)](https://youtu.be/5JcpOj2KtWc)
+[![Durand-Kerner Method video](https://img.youtube.com/vi/5JcpOj2KtWc/0.jpg "Durand-Kerner")](https://youtu.be/5JcpOj2KtWc)
 
 The video for Durand-Kerner can be found here [https://youtu.be/5JcpOj2KtWc](https://youtu.be/5JcpOj2KtWc). It is highly recommended that you have seen [Fixed Point Iteration Systems of Equations with Banach](https://youtu.be/xa2vUsYJD-c) and [Horner's Method](https://youtu.be/zEvfkSuPqWk). The primary sources in this video are:
 * Kerner's paper [https://link.springer.com/article/10.1007%2FBF02162564](https://link.springer.com/article/10.1007%2FBF02162564)
@@ -11,7 +11,7 @@ The video for Durand-Kerner can be found here [https://youtu.be/5JcpOj2KtWc](htt
 
 
 ## Aberth-Ehrlich
-[![Aberth-Ehrlich Method video](https://img.youtube.com/vi/XIzCzfMDSzk/0.jpg)](https://youtu.be/XIzCzfMDSzk)
+[![Aberth-Ehrlich Method video](https://img.youtube.com/vi/XIzCzfMDSzk/0.jpg "Aberth-Ehrlich")](https://youtu.be/XIzCzfMDSzk)
 
 The video for Aberth-Ehrlich can be found here [https://youtu.be/XIzCzfMDSzk](https://youtu.be/XIzCzfMDSzk). It is recommended that you have seen [Durand-Kerner](https://youtu.be/5JcpOj2KtWc) and [Newton Fractals](https://youtu.be/MWD2A0Vg2V0).
 

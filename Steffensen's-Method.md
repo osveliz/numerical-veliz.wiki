@@ -1,4 +1,4 @@
-[![Steffensen's Method video](https://img.youtube.com/vi/BTYTj0r5PZE/0.jpg)](https://youtu.be/BTYTj0r5PZE)
+[![Steffensen's Method video](https://img.youtube.com/vi/BTYTj0r5PZE/0.jpg "Steffensen's Method")](https://youtu.be/BTYTj0r5PZE)
 
 The video covering Steffensen's Method and Aitken's Δ² Method can be found here [https://youtu.be/BTYTj0r5PZE](https://youtu.be/BTYTj0r5PZE). Example code is given in [Steffensen.sml](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/Steffensen.sml) file, written in [SML/NJ](https://www.smlnj.org/) it has Aitken's Δ² Method and both versions of Steffensen's Method. You can run the program online from [CodingGround](http://tpcg.io/dwZ073). To run the program locally have SML/NJ installed ([smlnj.org](https://www.smlnj.org/)) then type `sml Steffensen.sml`in the terminal in the directory where Steffensen.sml is saved. If you'd rather not use the terminal use an IDE instead like [Geany](https://www.geany.org/) to run the program (change the execute option to `sml %e.sml`).
 
@@ -8,7 +8,7 @@ Reference links:
 * Version 2.0 [https://www.sciencedirect.com/science/article/pii/S1110256X1300028X](https://www.sciencedirect.com/science/article/pii/S1110256X1300028X)
 
 # Generalized Aitken-Steffensen
-[![Generalized Aitken-Steffensen Method video](https://img.youtube.com/vi/-x9_fSNrX3w/0.jpg)](https://youtu.be/-x9_fSNrX3w)
+[![Generalized Aitken-Steffensen Method video](https://img.youtube.com/vi/-x9_fSNrX3w/0.jpg "Generalized Aitken-Steffensen")](https://youtu.be/-x9_fSNrX3w)
 
 The video showing how to derive generalized Aitken's Δ² Method and generalized Steffensen's Method can be found [here](https://youtu.be/-x9_fSNrX3w). The [code](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/FixedPointAitkenSteffensen.rs) and [documentation](https://github.com/osveliz/numerical-veliz/wiki/Fixed-Point-Iteration) are given along with Fixed Point Iteration for Nonlinear Systems of Equations.
 

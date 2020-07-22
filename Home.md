@@ -43,6 +43,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)
 * [Fibonacci Search](Interval-based-Minimization)
+* [Golden-section Search](Interval-based-Minimization)
 ## Series
 * [Taylor Series](Taylor-Series)
 * [Machin-like formula](Computing-π) for π

@@ -16,3 +16,7 @@ Reference links:
 * [Synopsis palmariorum matheseos](https://books.google.com/books/about/Synopsis_palmariorum_matheseos.html?id=eZPRxQEACAAJ) by William Jones
 * [CLISP](https://github.com/clisp-lang/clisp/blob/520f02b36acbb49a9d0c93870f3dc4cb3d00e6d9/src/realtran.d) source code for π
 
+# Sublinear Convergence
+[![Sublinear Convergence video](https://img.youtube.com/vi/rOBo1vWmrQM/0.jpg "Sublinear Convergence #MegaFavNumbers")](https://youtu.be/rOBo1vWmrQM)
+
+The video covering the sublinear convergence order of the Gregory-Leibniz series can be found [here](https://youtu.be/rOBo1vWmrQM) with code [here](https://github.com/osveliz/numerical-veliz/blob/01ebb2bd9369c06ec5bd673a27681a7daaf92861/src/series/Sublinear.py) with the ability to run online via [CodingGround](http://tpcg.io/XUHGm1eX).

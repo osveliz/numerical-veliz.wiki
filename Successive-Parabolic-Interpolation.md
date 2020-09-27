@@ -1,0 +1,9 @@
+[![Jarratt's Method video](https://img.youtube.com/vi/KClFSnX-RGM/0.jpg "Jarratt's Method")](https://youtu.be/KClFSnX-RGM)
+
+The video covering Jarratt's Method - Successive Parabolic Interpolation can be found here [https://youtu.be/KClFSnX-RGM](https://youtu.be/KClFSnX-RGM).
+Example code is given in the [BrentJarrat.fs](https://github.com/osveliz/numerical-veliz/blob/master/src/minimization/BrentJarrat.fsx) file, written in [F#](https://fsharp.org/), it compares Jarratt's Method to Golden-section Search. You can run the program via [CodingGround]( http://tpcg.io/oha0KYUy). To run the program locally have F# installed then type `dotnet fsi BrentJarratt.fsx`in the terminal in the directory where BrentJarratt.fsx is saved. I recommend an IDE to edit the program like VS Code.
+
+Reference links:
+* Jarratt's paper [https://doi.org/10.1093/comjnl/10.1.82](https://doi.org/10.1093/comjnl/10.1.82)
+* Brent's book [https://maths-people.anu.edu.au/~brent/pub/pub011.html](https://maths-people.anu.edu.au/~brent/pub/pub011.html)
+* Code written by Richard Brent [zeroin.f](http://www.netlib.org/go/)

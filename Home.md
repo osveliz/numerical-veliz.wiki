@@ -26,6 +26,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Halley Fractal](Halley-Fractal)
 * [Householder Fractal](Householder-Fractal)
 * [Laguerre Fractal](Laguerre's-Method)
+* [Jarratt SPI Fractal](Jarratt-SPI-Fractal)
 ### Hybrid Root-Finding
 * [Dekker's Method](Brent's-Method)
 * [Brent's Method](Brent's-Method)

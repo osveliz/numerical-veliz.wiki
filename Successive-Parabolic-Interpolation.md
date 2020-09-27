@@ -6,4 +6,4 @@ Example code is given in the [BrentJarrat.fs](https://github.com/osveliz/numeric
 Reference links:
 * Jarratt's paper [https://doi.org/10.1093/comjnl/10.1.82](https://doi.org/10.1093/comjnl/10.1.82)
 * Brent's book [https://maths-people.anu.edu.au/~brent/pub/pub011.html](https://maths-people.anu.edu.au/~brent/pub/pub011.html)
-* Code written by Richard Brent [zeroin.f](http://www.netlib.org/go/)
+* Code written by Richard Brent [fmin.f](http://www.netlib.org/go/)

@@ -1,4 +1,4 @@
-[![Jarratt's Method video](https://img.youtube.com/vi/KClFSnX-RGM/0.jpg "Jarratt's Method")](https://youtu.be/KClFSnX-RGM)
+[![Jarratt's Method video](https://img.youtube.com/vi/3WHcQofG7B8/0.jpg "Jarratt's Method")](https://youtu.be/3WHcQofG7B8)
 
 For Jarratt's Method / SPI documentation visit [here](https://github.com/osveliz/numerical-veliz/wiki/Successive-Parabolic-Interpolation). See [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal) for additional fractal information.
 

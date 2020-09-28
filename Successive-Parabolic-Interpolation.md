@@ -1,6 +1,6 @@
-[![Jarratt's Method video](https://img.youtube.com/vi/KClFSnX-RGM/0.jpg "Jarratt's Method")](https://youtu.be/KClFSnX-RGM)
+[![Jarratt's Method SPI video](https://img.youtube.com/vi/3WHcQofG7B8/0.jpg "Jarratt's Method SPI")](https://youtu.be/3WHcQofG7B8)
 
-The video covering Jarratt's Method - Successive Parabolic Interpolation can be found here [https://youtu.be/KClFSnX-RGM](https://youtu.be/KClFSnX-RGM).
+The video covering Jarratt's Method - Successive Parabolic Interpolation can be found here [https://youtu.be/3WHcQofG7B8](https://youtu.be/3WHcQofG7B8).
 Example code is given in the [BrentJarrat.fs](https://github.com/osveliz/numerical-veliz/blob/master/src/minimization/BrentJarrat.fsx) file, written in [F#](https://fsharp.org/), it compares Jarratt's Method to Golden-section Search. You can run the program via [CodingGround]( http://tpcg.io/oha0KYUy). To run the program locally have F# installed then type `dotnet fsi BrentJarratt.fsx`in the terminal in the directory where BrentJarratt.fsx is saved. I recommend an IDE to edit the program like [VS Code](https://code.visualstudio.com/).
 
 Reference links:

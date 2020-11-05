@@ -1,3 +1,5 @@
+For Brent's Minimization Method visit [here](Brent's-Minimization-Method).
+
 [![Brent's Method video](https://img.youtube.com/vi/-bLSRiokgFk/0.jpg "Brent's Method")](https://youtu.be/-bLSRiokgFk)
 
 The video covering the Brent-Dekker Method can be found here [https://youtu.be/-bLSRiokgFk](https://youtu.be/-bLSRiokgFk).

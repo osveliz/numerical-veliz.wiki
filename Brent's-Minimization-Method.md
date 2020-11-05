@@ -1,4 +1,4 @@
-For Brent's Rootfinding Method visit [here](../Brent's-Method)
+For Brent's Rootfinding Method visit [here](Brent's-Method)
 
 [![Brent's Minimization Method video](https://img.youtube.com/vi/BQm7uTYC0sg/0.jpg "Brent's Method")](https://youtu.be/BQm7uTYC0sg)
 

@@ -46,6 +46,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Fibonacci Search](Interval-based-Minimization)
 * [Golden-section Search](Interval-based-Minimization)
 * [Jarratt's Method / Successive Parabolic Interpolation](Successive-Parabolic-Interpolation)
+* [Brent's Minimization Method](Brent's-Minimization-Method)
 ## Series
 * [Taylor Series](Taylor-Series)
 * [Machin-like formula](Computing-π) for π

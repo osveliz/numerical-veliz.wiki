@@ -10,3 +10,4 @@ Reference links:
 * Code written by Richard Brent [fmin.f](http://www.netlib.org/go/)
 * MATLAB `fminbnd` docmuentation [Mathworks](https://www.mathworks.com/help/matlab/ref/fminbnd.html)
 * SciPy's `minimize_scalar` documentation [docs.scipy.org](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize_scalar.html)
+* GNU Octave fminbnd documentation [https://octave.org/doc/v4.0.1/Minimizers.html](https://octave.org/doc/v4.0.1/Minimizers.html)

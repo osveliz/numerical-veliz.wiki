@@ -103,3 +103,6 @@ cy(x,y) = y - a * ( (-2*x*(-x-2*y**2+1))/(8*x*y-2*y) - (x**2+y**2-1)/(8*x*y-2*y)
 a = complex(0.5,0.5)
 ```
 ![circle-parabola-a](https://github.com/osveliz/numerical-veliz/blob/master/photos/MultiVarNewtonFractal/circleparabola-halfhalfi.png "circle-parabola-a")
+
+### Creating a 3D multivariable fractal
+Create 3 square slices without ticks one for each variable set to zero. Setting `i=0` is the default by only plotting in the x and y. Set `x=0` by using `complex(0,x)` in place of `x` in the `splot`. Use the same process for `y=0`. It is best to rename the resulting images to keep track of which image is which plane. Then run the provided MATLAB / GNU Octave code found [here](https://github.com/osveliz/numerical-veliz/blob/master/photos/MultiVarNewtonFractal/square/3DFractal.m) to create a 3D model by combining the slices. Press any key to start the camera rotation.

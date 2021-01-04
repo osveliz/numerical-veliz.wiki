@@ -16,7 +16,7 @@ There are multiple videos related to Newton's Method for finding the root of a s
 Solving nonlinear systems with Generalized Newton's Method is discussed in [this video](https://youtu.be/p0SBubUfwiI) with code located in [Generalized Newton's Method](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GeneralNewton.m). It is written in [GNU Octave](https://www.gnu.org/software/octave/index) but should work in [MATLAB](https://www.mathworks.com/products/matlab.html). The code can be run online through [octave-online](https://octave-online.net/bucket~4Zb53ftB5TeXSaLNXai7zG). If locally using GNU Octave, be sure that the symbolic package has been installed. In case it isn't use the command `pkg install -forge symbolic` which only has to be run once. Documentation for the symbolic package can be found [here](https://wiki.octave.org/Symbolic_package).
 
 ### References
-* "Historical Development of the Newton–Raphson Method" [https://doi.org/10.1137/1037125](https://doi.org/10.1137/1037125)
-* "Thomas Simpson and ‘Newton's method of approximation’: an enduring myth" [https://doi.org/10.1017/S0007087400029150](https://doi.org/10.1017/S0007087400029150)
-* "Essays on Several Curious and Useful Subjects, in Speculative and Mix'd Mathematicks" [https://books.google.com/books?id=3HpYAAAAcAAJ&dq](https://books.google.com/books?id=3HpYAAAAcAAJ&dq)
-* "A New Treatise of Fluxions" [https://books.google.com/books?id=GGZbUevBqskC](https://books.google.com/books?id=GGZbUevBqskC)
+* "Historical Development of the Newton–Raphson Method" by Ypma [https://doi.org/10.1137/1037125](https://doi.org/10.1137/1037125)
+* "Thomas Simpson and ‘Newton's method of approximation’: an enduring myth" by Kollerstrom [https://doi.org/10.1017/S0007087400029150](https://doi.org/10.1017/S0007087400029150)
+* "Essays on Several Curious and Useful Subjects, in Speculative and Mix'd Mathematicks" by Simpson [https://books.google.com/books?id=3HpYAAAAcAAJ&dq](https://books.google.com/books?id=3HpYAAAAcAAJ&dq)
+* "A New Treatise of Fluxions" by Simpson [https://books.google.com/books?id=GGZbUevBqskC](https://books.google.com/books?id=GGZbUevBqskC)

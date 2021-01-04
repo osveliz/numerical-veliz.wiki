@@ -11,7 +11,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Aitken's Δ² Method](Steffensen's-Method)
 * [Steffensen's Method](Steffensen's-Method)
 * [Wegstein's Method](Wegstein's-Method)
-* [Newton's Method](NewtSafe)
+* [Newton's Method](Newton's-Method)
 * [Newton's Method Convergence Interval](Plotting-Newton's-Method-and-Halley's-Method)
 * [Horner's Method](Horner's-Method)
 * [Laguerre's Method](Laguerre's-Method)
@@ -40,6 +40,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Generalized Aitken-Steffensen](Steffensen's-Method)
 * [Durand-Kerner Method](Simultaneous-Polynomial-Rootfinding)
 * [Aberth-Ehrlich](Simultaneous-Polynomial-Rootfinding)
+* [Generalized Newton's Method](Newton's-Method)
 ## Minimization
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)

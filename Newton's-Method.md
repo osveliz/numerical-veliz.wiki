@@ -7,11 +7,7 @@ A playlist of all videos related to Newton's Method can be found [here](https://
 [![Newton-Bisection Hybrid](https://img.youtube.com/vi/FD3BPTMGJds/0.jpg "Newton-Bisection Hybrid Method")](https://youtu.be/FD3BPTMGJds)
 [![Newton Fractal](https://img.youtube.com/vi/MWD2A0Vg2V0/0.jpg "Newton Fractals")](https://youtu.be/MWD2A0Vg2V0)
 
-There are multiple videos related to Newton's Method for finding the root of a single equation.
-
-The [Original](https://youtu.be/E24zUEKqgwQ) and the [Video Mistakes](https://youtu.be/4jw0cjddmB8).
-
-The topic is also expanded upon in [Newton's Method Convergence Interval](https://youtu.be/zyXRo8Qjj0A) (code: [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/PlotNewtonHalley.r) documentation: [here](Plotting-Newton's-Method-and-Halley's-Method)) and [Newton-Bisection Hybrid](https://youtu.be/FD3BPTMGJds) (code: [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/NewtSafe.adb) documentation: [here](NewtSafe)) as well as [Newton Fractals](https://youtu.be/MWD2A0Vg2V0) (code: [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/NewtonFractal.plt) documentation: [here](Newton-Fractal)).
+There are multiple videos related to Newton's Method for finding the root of a single equation. The [Original](https://youtu.be/E24zUEKqgwQ) and the [Video Mistakes](https://youtu.be/4jw0cjddmB8). The topic is also expanded upon in [Newton's Method Convergence Interval](https://youtu.be/zyXRo8Qjj0A) (code: [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/PlotNewtonHalley.r) documentation: [here](Plotting-Newton's-Method-and-Halley's-Method)) and [Newton-Bisection Hybrid](https://youtu.be/FD3BPTMGJds) (code: [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/NewtSafe.adb) documentation: [here](NewtSafe)) as well as [Newton Fractals](https://youtu.be/MWD2A0Vg2V0) (code: [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/NewtonFractal.plt) documentation: [here](Newton-Fractal)).
 
 
 # Solving Systems of Equations

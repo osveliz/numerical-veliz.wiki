@@ -7,37 +7,45 @@ The video covering Jarrat SPI Fractals can be found here [https://youtu.be/KClFS
 The following fractals were created using the following functions and settings normally centered at 0 + 0i with r of 2 and a 16:9 ratio. 
 
 ## z<sup>4</sup>/4 - z
-```
+```gnuplot
 f(z) = z ** 4 / 4 - z
 ```
 ![z^4/4-z](https://github.com/osveliz/numerical-veliz/blob/master/photos/JarrattSPIFractal/z4o4-z.png "z^4/4-z")
-`a = complex(0.5,0.5)`
+```gnuplot
+a = complex(0.5,0.5)
+```
 ![z^4/4-z](https://github.com/osveliz/numerical-veliz/blob/master/photos/JarrattSPIFractal/z4o4-zhalf%2Bhalfi.png "z^4/4-z a=0.5+0.5i")
-`r = .5`
+```gnuplot
+r = .5
+```
 ![z^4/4-z](https://github.com/osveliz/numerical-veliz/blob/master/photos/JarrattSPIFractal/z4o4-zhalf%2Bhalfizoom.png "z^4/4-z a=0.5+0.5i r=.5")
 
 ## z<sup>9</sup>/9+3z<sup>5</sup>-16z
-```
+```gnuplot
 f(z) = z**9 / 9 + 3*z**5 - 16z
 ```
 ![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/JarrattSPIFractal/z9o9%2B3z5-16z.png "z^9/9+3z^5-16z")
-`a = complex(0.5,0.5)`
+```gnuplot
+a = complex(0.5,0.5)
+```
 ![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/JarrattSPIFractal/z9o9%2B3z5-16zhalfhalfi.png "z^9/9+3z^5-16z a=0.5+0.5i")
-`r = .52`
+```gnuplot
+r = .52
+```
 ![z^8-15z^4+16](https://github.com/osveliz/numerical-veliz/blob/master/photos/JarrattSPIFractal/z9o9%2B3z5-16zhalfhalfizoom52.png "z^9/9+3z^5-16z a=0.5+0.5i r=0.52")
 
 ## arctan(z)
-```
+```gnuplot
 f(z) = atan(z)
 ```
 ![arctan](https://github.com/osveliz/numerical-veliz/blob/master/photos/JarrattSPIFractal/arctan.png "arctan(z)")
 
 ## -cos(z)
-```
+```gnuplot
 f(z) = -cos(z)
 ```
 ![-cos](https://github.com/osveliz/numerical-veliz/blob/master/photos/JarrattSPIFractal/-cos.png "-cos(z)")
-```
+```gnuplot
 centerx = pi/2
 r = 0.14
 ```

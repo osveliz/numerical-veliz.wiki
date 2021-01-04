@@ -7,21 +7,21 @@ You can run the program online via [CodingGround]( http://tpcg.io/tUbDAdlj). To 
 
 To plot a different function edit the following variables and functions:
 ### arctan
-```
+```r
 name <- "arctan(x)"
 f <- function(x) atan(x)
 fp <- function(x) 1.0 / (x^2 + 1)
 fp2 <- function(x) (-2*x) / ((x^2+1)^2)
 ```
 ### x<sup>2</sup>-x-1
-```
+```r
 name <- "x^2-x-1"
 f <- function(x) x^2-x-1
 fp <- function(x) 2*x-1
 fp2 <- function(x) 2
 ```
 ### x<sup>3</sup>-x<sup>2</sup>-x-1
-```
+```r
 name <- "x^3-x^2-x-1"
 f <- function(x) x^3-x^2-x-1
 fp <- function(x) 3*x^2-2*x-1

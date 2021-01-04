@@ -1,30 +1,26 @@
 [![Muller's Method video](https://img.youtube.com/vi/XIIEjwtkONc/0.jpg "Muller's Method")](https://youtu.be/XIIEjwtkONc)
 
 The video for Muller's Method can be found here [https://youtu.be/XIIEjwtkONc](https://youtu.be/XIIEjwtkONc). Example code is given in the [Muller.py](https://github.com/osveliz/numerical-veliz/tree/master/src/rootfinding/Muller.py) file, written in Python, which finds the roots of the function f(x) = x^3 - x^2 - x - 1 using the starting points 0, 1, and 2. If you would like to alter the starting points change:
-***
-~~~~
+
+```python
 xnm2 = 0  
 xnm1 = 1  
 xn = 2  
 #xnm2 = -2  
 #xnm1 = -1  
 #xn = 0  
-~~~~
+```
 
-***
 to
 
-***
-
-~~~~
+```python
 #xnm2 = 0  
 #xnm1 = 1  
 #xn = 2  
 xnm2 = -2  
 xnm1 = -1  
 xn = 0  
-~~~~
-***
+```
 You can execute the program online via [CodingGround](http://tpcg.io/06R9ae). To run the program locally have [Python](https://www.python.org/) installed then type `python Muller.py` in the terminal in the directory where Muller.py is saved. If you'd rather not use the terminal use an IDE like [Geany](https://www.geany.org/) to open and run the program.
 
 References:

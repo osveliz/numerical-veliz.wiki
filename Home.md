@@ -20,6 +20,8 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Secant Method](Brent's-Method)
 * [Inverse Quadratic Interpolation](Brent's-Method)
 * [Muller's Method](Muller's-Method)
+* [Durand-Kerner Method](Simultaneous-Polynomial-Rootfinding)
+* [Aberth-Ehrlich](Simultaneous-Polynomial-Rootfinding)
 ### Fractals and Complex Plane
 * [Complex Plots](Complex-Plots)
 * [Newton Fractal](Newton-Fractal)
@@ -38,8 +40,6 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 ## Systems of Equations
 * [Fixed Point Iteration](Fixed-Point-Iteration) for Nonlinear Systems
 * [Generalized Aitken-Steffensen](Steffensen's-Method)
-* [Durand-Kerner Method](Simultaneous-Polynomial-Rootfinding)
-* [Aberth-Ehrlich](Simultaneous-Polynomial-Rootfinding)
 * [Generalized Newton's Method](Newton's-Method)
 * [Generalized Secant Method](QuasiNewton)
 ## Minimization

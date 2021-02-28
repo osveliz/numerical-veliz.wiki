@@ -1,0 +1,13 @@
+There are many different Quasi-Newton Methods. Code for all of these methods covered in this repository is written in [Julia](https://julialang.org/) and can be found at [QuasiNewton.jl](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/QuasiNewton.jl). This program can be run online via [repl.it](https://repl.it/@osveliz/QuasiNewton). To run locally, have Julia installed and run the command `julia QuasiNewton.jl` in the directory where the program is saved.
+
+#Secant Method for Systems of Nonlinear Equations
+[![Generalized Secant Method video](https://img.youtube.com/vi/Pln7T0sd03M/0.jpg "Secant Method for Systems of Nonlinear Equations")](https://youtu.be/Pln7T0sd03M)
+
+The video covering this method can be found [here](https://youtu.be/Pln7T0sd03M).
+
+Reference links:
+* Wolfe's paper [https://doi.org/10.1145/368518.368542](https://doi.org/10.1145/368518.368542)
+* Bittner's paper - Technische Universität Dresden
+* Tornheim's paper [https://doi.org/10.1145/321217.321224](https://doi.org/10.1145/321217.321224)
+* Barnes's paper [https://doi.org/10.1093/comjnl/8.1.66](https://doi.org/10.1093/comjnl/8.1.66)
+* Brent's papers [https://doi.org/10.1137/0710031](https://doi.org/10.1137/0710031) and [https://doi.org/10.1007/978-1-4684-2001-2_7](https://doi.org/10.1007/978-1-4684-2001-2_7)

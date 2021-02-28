@@ -41,6 +41,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Durand-Kerner Method](Simultaneous-Polynomial-Rootfinding)
 * [Aberth-Ehrlich](Simultaneous-Polynomial-Rootfinding)
 * [Generalized Newton's Method](Newton's-Method)
+* [Generalized Secant Method](QuasiNewton)
 ## Minimization
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)

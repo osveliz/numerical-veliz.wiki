@@ -8,7 +8,7 @@ The video covering this method can be found [here](https://youtu.be/Pln7T0sd03M)
 
 Reference links:
 * Wolfe's paper [https://doi.org/10.1145/368518.368542](https://doi.org/10.1145/368518.368542)
-* Bittner's paper - Technische Universität Dresden
+* Bittner's paper - [Technische Universität Dresden](https://katalog.slub-dresden.de/en/id/0-129089192/)
 * Tornheim's paper [https://doi.org/10.1145/321217.321224](https://doi.org/10.1145/321217.321224)
 * Barnes's paper [https://doi.org/10.1093/comjnl/8.1.66](https://doi.org/10.1093/comjnl/8.1.66)
 * Brent's papers [https://doi.org/10.1137/0710031](https://doi.org/10.1137/0710031) and [https://doi.org/10.1007/978-1-4684-2001-2_7](https://doi.org/10.1007/978-1-4684-2001-2_7)

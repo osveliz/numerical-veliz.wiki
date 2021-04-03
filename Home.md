@@ -40,9 +40,9 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 ## Systems of Equations
 * [Generalized Fixed Point Iteration](Fixed-Point-Iteration)
 * [Generalized Aitken-Steffensen](Steffensen's-Method)
-* [Generalized Traub-Steffensen](Steffensen's-Method)
 * [Generalized Newton's Method](Newton's-Method)
 * [Generalized Secant Method](QuasiNewton)
+* [Generalized Traub-Steffensen](Steffensen's-Method)
 ## Minimization
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)

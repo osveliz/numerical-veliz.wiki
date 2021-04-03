@@ -12,3 +12,13 @@ Reference links:
 * Tornheim's paper [https://doi.org/10.1145/321217.321224](https://doi.org/10.1145/321217.321224)
 * Barnes's paper [https://doi.org/10.1093/comjnl/8.1.66](https://doi.org/10.1093/comjnl/8.1.66)
 * Brent's papers [https://doi.org/10.1137/0710031](https://doi.org/10.1137/0710031) and [https://doi.org/10.1007/978-1-4684-2001-2_7](https://doi.org/10.1007/978-1-4684-2001-2_7)
+
+# Steffensen's Method for Systems of Nonlinear Equations
+
+[![Generalized Steffensen's Method video](https://img.youtube.com/vi/p2OPlnHJPNI/0.jpg "Steffensen's Method for Systems of Nonlinear Equations")](https://youtu.be/p2OPlnHJPNI)
+
+The video covering this method can be found [here]().
+
+Reference links:
+* "Iterative Methods for the Solution of Equations" by J. F. Traub [archive.org](https://archive.org/details/iterativemethods0000trau)
+* Soleymani et. al. [https://doi.org/10.1155/2014/705375](https://doi.org/10.1155/2014/705375)

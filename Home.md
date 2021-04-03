@@ -42,7 +42,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Generalized Aitken-Steffensen](Steffensen's-Method)
 * [Generalized Newton's Method](Newton's-Method)
 * [Generalized Secant Method](QuasiNewton)
-* [Generalized Traub-Steffensen](Steffensen's-Method)
+* [Generalized Traub-Steffensen](QuasiNewton)
 ## Minimization
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)

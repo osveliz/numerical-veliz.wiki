@@ -40,6 +40,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 ## Systems of Equations
 * [Fixed Point Iteration](Fixed-Point-Iteration) for Nonlinear Systems
 * [Generalized Aitken-Steffensen](Steffensen's-Method)
+* [Generalized Traub-Steffensen](Steffensen's-Method)
 * [Generalized Newton's Method](Newton's-Method)
 * [Generalized Secant Method](QuasiNewton)
 ## Minimization

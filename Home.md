@@ -38,7 +38,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Inverse Power Method](Power-Method)
 * [Rayleigh Quotient](Power-Method)
 ## Systems of Equations
-* [Fixed Point Iteration](Fixed-Point-Iteration) for Nonlinear Systems
+* [Generalized Fixed Point Iteration](Fixed-Point-Iteration)
 * [Generalized Aitken-Steffensen](Steffensen's-Method)
 * [Generalized Traub-Steffensen](Steffensen's-Method)
 * [Generalized Newton's Method](Newton's-Method)

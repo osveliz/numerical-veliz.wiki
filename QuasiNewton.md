@@ -15,9 +15,9 @@ Reference links:
 
 # Steffensen's Method for Systems of Nonlinear Equations
 
-[![Generalized Steffensen's Method video](https://img.youtube.com/vi/kFEto1K4TDM/0.jpg "Steffensen's Method for Systems of Nonlinear Equations")](https://youtu.be/kFEto1K4TDM)
+[![Generalized Steffensen's Method video](https://img.youtube.com/vi/ndf2vjXjXzQ/0.jpg "Steffensen's Method for Systems of Nonlinear Equations")](https://youtu.be/ndf2vjXjXzQ)
 
-The video covering this method can be found [here](kFEto1K4TDM/0.jpg).
+The video covering this method can be found [here](https://youtu.be/ndf2vjXjXzQ).
 
 Reference links:
 * "Iterative Methods for the Solution of Equations" by J. F. Traub [archive.org](https://archive.org/details/iterativemethods0000trau)

@@ -15,7 +15,7 @@ Reference links:
 
 # Steffensen's Method for Systems of Nonlinear Equations
 
-[![Generalized Steffensen's Method video](https://img.youtube.com/vi/p2OPlnHJPNI/0.jpg "Steffensen's Method for Systems of Nonlinear Equations")](https://youtu.be/p2OPlnHJPNI)
+[![Generalized Steffensen's Method video](https://img.youtube.com/vi/kFEto1K4TDM/0.jpg "Steffensen's Method for Systems of Nonlinear Equations")](https://youtu.be/kFEto1K4TDM)
 
 The video covering this method can be found [here]().
 

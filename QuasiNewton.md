@@ -4,7 +4,7 @@ There are many different Quasi-Newton Methods. Code for all of these methods cov
 
 [![Generalized Secant Method video](https://img.youtube.com/vi/p2OPlnHJPNI/0.jpg "Secant Method for Systems of Nonlinear Equations")](https://youtu.be/p2OPlnHJPNI)
 
-The video covering this method can be found [here](https://youtu.be/Pln7T0sd03M).
+The video covering this method can be found [here](https://youtu.be/p2OPlnHJPNI).
 
 Reference links:
 * Wolfe's paper [https://doi.org/10.1145/368518.368542](https://doi.org/10.1145/368518.368542)
@@ -17,7 +17,7 @@ Reference links:
 
 [![Generalized Steffensen's Method video](https://img.youtube.com/vi/kFEto1K4TDM/0.jpg "Steffensen's Method for Systems of Nonlinear Equations")](https://youtu.be/kFEto1K4TDM)
 
-The video covering this method can be found [here]().
+The video covering this method can be found [here](kFEto1K4TDM/0.jpg).
 
 Reference links:
 * "Iterative Methods for the Solution of Equations" by J. F. Traub [archive.org](https://archive.org/details/iterativemethods0000trau)

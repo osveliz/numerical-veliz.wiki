@@ -2,7 +2,17 @@
 
 [![MIT license](http://img.shields.io/badge/license-MIT-brightgreen.svg)](http://opensource.org/licenses/MIT)
 
-These programs are examples for Numerical Analysis tutorial videos created by Oscar Veliz [https://www.youtube.com/OscarVeliz](https://www.youtube.com/OscarVeliz). They are written in numerous languages such as C, Python, Haskell, SML/NJ, Julia, Ada, Rust, OCaml, Go, Kotlin, Perl, gnuplot, CLISP, Pascal, GNU Octave, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language; that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials. The topics so far include:
+These programs are examples for Numerical Analysis tutorial videos created by Oscar Veliz [https://www.youtube.com/OscarVeliz](https://www.youtube.com/OscarVeliz). They are written in numerous languages such as C, Python, Haskell, SML/NJ, Julia, Ada, Rust, OCaml, Go, Kotlin, Perl, gnuplot, CLISP, Pascal, GNU Octave, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language; that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials.
+
+# Table of Contents
+* [Root-Finding](#root-finding)
+    * [Fractals](#fractals-and-complex-plane)
+    * [Hybrid Root-Finding](#hybrid-root-finding)
+* [Eigenvalues](#eigenvalues)
+* [Systems of Equations](#systems-of-equations)
+* [Minimization](#minimization)
+* [Series](#series)
+---
 
 ## Root-Finding
 * [Bisection Method](False-Position-Method---Regula-Falsi)

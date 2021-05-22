@@ -48,12 +48,12 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Inverse Power Method](Power-Method)
 * [Rayleigh Quotient](Power-Method)
 ## Systems of Equations
-* [Generalized Fixed Point Iteration](Fixed-Point-Iteration)
-* [Generalized Aitken-Steffensen](Steffensen's-Method)
+* [Generalized Fixed Point Iteration Method](Fixed-Point-Iteration)
+* [Generalized Aitken-Steffensen Method](Steffensen's-Method)
 * [Generalized Newton's Method](Newton's-Method)
 * [Generalized Secant Method](QuasiNewton)
-* [Generalized Traub-Steffensen](QuasiNewton)
-* [Generalized Finite Difference](QuasiNewton)
+* [Generalized Traub-Steffensen Method](QuasiNewton)
+* [Generalized Finite Difference Method](QuasiNewton)
 ## Minimization
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)

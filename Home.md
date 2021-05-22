@@ -43,6 +43,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Generalized Newton's Method](Newton's-Method)
 * [Generalized Secant Method](QuasiNewton)
 * [Generalized Traub-Steffensen](QuasiNewton)
+* [Generalized Finite Difference](QuasiNewton)
 ## Minimization
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)

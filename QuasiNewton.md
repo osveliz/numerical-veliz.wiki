@@ -23,7 +23,7 @@ Reference links:
 * "Iterative Methods for the Solution of Equations" by J. F. Traub [archive.org](https://archive.org/details/iterativemethods0000trau)
 * Soleymani et. al. [https://doi.org/10.1155/2014/705375](https://doi.org/10.1155/2014/705375)
 
-# Generalized Finite Difference Method for Systems of Nonlinear Equations
+# Finite Difference Method for Systems of Nonlinear Equations
 
 [![Generalized Finite Difference Method video](https://img.youtube.com/vi/G25sGOWkOuQ/0.jpg "Finite Difference Method for Systems of Nonlinear Equations")](https://youtu.be/G25sGOWkOuQ)
 

@@ -1,5 +1,10 @@
 There are many different Quasi-Newton Methods. Code for all of these methods covered in this repository is written in [Julia](https://julialang.org/) and can be found at [QuasiNewton.jl](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/QuasiNewton.jl). This program can be run online via [repl.it](https://repl.it/@osveliz/QuasiNewton). To run locally, have Julia installed and run the command `julia QuasiNewton.jl` in the directory where the program is saved.
 
+### Table of Contents
+* [Secant Method](#secant-method-for-systems-of-nonlinear-equations)
+* [Steffensen's Method](#steffensen-s-method-for-systems-of-nonlinear-equations)
+* [Finite Difference Method](#finite-difference-method-for-systems-of-nonlinear-equations)
+---
 # Secant Method for Systems of Nonlinear Equations
 
 [![Generalized Secant Method video](https://img.youtube.com/vi/p2OPlnHJPNI/0.jpg "Secant Method for Systems of Nonlinear Equations")](https://youtu.be/p2OPlnHJPNI)
@@ -28,3 +33,9 @@ Reference links:
 [![Generalized Finite Difference Method video](https://img.youtube.com/vi/G25sGOWkOuQ/0.jpg "Finite Difference Method for Systems of Nonlinear Equations")](https://youtu.be/G25sGOWkOuQ)
 
 The video covering this method can be found [here](https://youtu.be/G25sGOWkOuQ).
+
+---
+### Other Methods for Nonlinear Systems
+* [Newton's Method](../Newton-s-Method#solving-systems-of-equations)
+* [Fixed Point Iteration]()
+* [Generalized Aitken-Steffensen]()

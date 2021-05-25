@@ -37,5 +37,5 @@ The video covering this method can be found [here](https://youtu.be/G25sGOWkOuQ)
 ---
 ### Other Methods for Nonlinear Systems
 * [Newton's Method](Newton's-method#solving-systems-of-equations)
-* [Fixed Point Iteration]()
+* [Fixed Point Iteration](Fixed-Point-Iteration#solving-systems-of-equations)
 * [Generalized Aitken-Steffensen]()

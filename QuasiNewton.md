@@ -36,6 +36,6 @@ The video covering this method can be found [here](https://youtu.be/G25sGOWkOuQ)
 
 ---
 ### Other Methods for Nonlinear Systems
-* [Newton's Method](Newton-s-Method#solving-systems-of-equations)
+* [Newton's Method](newton-s-method#solving-systems-of-equations)
 * [Fixed Point Iteration]()
 * [Generalized Aitken-Steffensen]()

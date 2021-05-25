@@ -9,7 +9,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
     * [Fractals](#fractals-and-complex-plane)
     * [Hybrid Root-Finding](#hybrid-root-finding)
 * [Eigenvalues](#eigenvalues)
-* [Systems of Equations](#systems-of-nonlinear-equations)
+* [System of Nonlinear Equations](#systems-of-nonlinear-equations)
 * [Minimization](#minimization)
 * [Series](#series)
 ---

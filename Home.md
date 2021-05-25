@@ -9,7 +9,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
     * [Fractals](#fractals-and-complex-plane)
     * [Hybrid Root-Finding](#hybrid-root-finding)
 * [Eigenvalues](#eigenvalues)
-* [Systems of Equations](#systems-of-equations)
+* [Systems of Equations](#systems-of-nonlinear-equations)
 * [Minimization](#minimization)
 * [Series](#series)
 ---
@@ -47,10 +47,10 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Power Method](Power-Method)
 * [Inverse Power Method](Power-Method)
 * [Rayleigh Quotient](Power-Method)
-## Systems of Equations
+## Systems of Nonlinear Equations
 * [Generalized Fixed Point Iteration Method](Fixed-Point-Iteration)
 * [Generalized Aitken-Steffensen Method](Steffensen's-Method)
-* [Generalized Newton's Method](Newton's-Method)
+* [Generalized Newton's Method](Newton's-method#solving-systems-of-equations)
 * [Generalized Secant Method](QuasiNewton)
 * [Generalized Traub-Steffensen Method](QuasiNewton)
 * [Generalized Finite Difference Method](QuasiNewton)

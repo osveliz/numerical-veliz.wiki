@@ -37,9 +37,9 @@ The video covering this method can be found [here](https://youtu.be/G25sGOWkOuQ)
 
 # Broyden's Method
 
-[![Broyden's Method video](https://img.youtube.com/vi/D_IMOmZegQk/0.jpg "Broyden's Method")](https://youtu.be/D_IMOmZegQk)
+[![Broyden's Method video](https://img.youtube.com/vi/UlLGzW-KjHs/0.jpg "Broyden's Method")](https://youtu.be/UlLGzW-KjHs)
 
-The video covering this method can be found [here](https://youtu.be/D_IMOmZegQk).
+The video covering this method can be found [here](https://youtu.be/UlLGzW-KjHs).
 
 Reference links:
 * "A class of methods for solving nonlinear simultaneous equations" by Charles G. Broyden [https://doi.org/10.2307/2003941](https://doi.org/10.2307/2003941)

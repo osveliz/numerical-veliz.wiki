@@ -4,6 +4,7 @@ There are many different Quasi-Newton Methods. Code for all of these methods cov
 * [Secant Method](#secant-method-for-systems-of-nonlinear-equations)
 * [Steffensen's Method](#steffensen-s-method-for-systems-of-nonlinear-equations)
 * [Finite Difference Method](#finite-difference-method-for-systems-of-nonlinear-equations)
+* [Broyden's Method](#broyden-s-method)
 ---
 # Secant Method for Systems of Nonlinear Equations
 
@@ -33,6 +34,22 @@ Reference links:
 [![Generalized Finite Difference Method video](https://img.youtube.com/vi/G25sGOWkOuQ/0.jpg "Finite Difference Method for Systems of Nonlinear Equations")](https://youtu.be/G25sGOWkOuQ)
 
 The video covering this method can be found [here](https://youtu.be/G25sGOWkOuQ).
+
+# Broyden's Method
+
+[![Broyden's Method video](https://img.youtube.com/vi/-----/0.jpg "Broyden's Method")](https://youtu.be/----)
+
+The video covering this method can be found [here](https://youtu.be/-----).
+
+Reference links:
+* "A class of methods for solving nonlinear simultaneous equations" by Charles G. Broyden [https://doi.org/10.2307/2003941](https://doi.org/10.2307/2003941)
+* "A faster Broyden method" by Kvaalen [https://doi.org/10.1007/BF01931297](https://doi.org/10.1007/BF01931297)
+* "On Some Methods Based on Broyden's Secant Approximation to the Hessian" by Dennis [https://hdl.handle.net/1813/5946](https://hdl.handle.net/1813/5946)
+* "On the discovery of the 'good Broyden' method" by C. G. Broyden [https://doi.org/10.1007/s101070050111](https://doi.org/10.1007/s101070050111)
+* "The convergence of an algorithm for solving sparse nonlinear systems" by C. G. Broyden [https://www.ams.org/](https://www.ams.org/mcom/1971-25-114/S0025-5718-1971-0297122-5/S0025-5718-1971-0297122-5.pdf)
+* "On the Local and Superlinear Convergence of Quasi-Newton Methods" by Broyden, Dennis, and Moré [https://doi.org/10.1093/imamat/12.3.223](https://doi.org/10.1093/imamat/12.3.223)
+* "Some Convergence Properties of Broyden's Method" by Gay [https://doi.org/10.1137/0716047](https://doi.org/10.1137/0716047)
+* "Adjustment of an Inverse Matrix Corresponding to a Change in One Element of a Given Matrix" by Sherman and Morrison [https://www.jstor.org/stable/2236561](https://www.jstor.org/stable/2236561)
 
 ---
 ### Other Methods for Nonlinear Systems

@@ -49,7 +49,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Rayleigh Quotient](Power-Method)
 ## Systems of Nonlinear Equations
 * [Generalized Fixed Point Iteration Method](Fixed-Point-Iteration)
-* [Generalized Aitken-Steffensen Method](Steffensen's-Method)
+* [Generalized Aitken-Steffensen Method](Steffensen's-Method#generalized-aitken-steffensen)
 * [Generalized Newton's Method](Newton's-method#solving-systems-of-equations)
 * [Generalized Secant Method](QuasiNewton#secant-method-for-systems-of-nonlinear-equations)
 * [Generalized Traub-Steffensen Method](QuasiNewton#steffensens-method-for-systems-of-nonlinear-equations)

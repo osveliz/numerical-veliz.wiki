@@ -51,7 +51,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Generalized Fixed Point Iteration Method](Fixed-Point-Iteration)
 * [Generalized Aitken-Steffensen Method](Steffensen's-Method)
 * [Generalized Newton's Method](Newton's-method#solving-systems-of-equations)
-* [Generalized Secant Method](QuasiNewton)
+* [Generalized Secant Method](QuasiNewton#secant-method-for-systems-of-nonlinear-equations)
 * [Generalized Traub-Steffensen Method](QuasiNewton#steffensens-method-for-systems-of-nonlinear-equations)
 * [Generalized Finite Difference Method](QuasiNewton#finite-difference-method-for-systems-of-nonlinear-equations)
 * [Broyden's Method](QuasiNewton#broydens-method)

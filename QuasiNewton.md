@@ -4,7 +4,7 @@ There are many different Quasi-Newton Methods. Code for all of these methods cov
 * [Secant Method](#secant-method-for-systems-of-nonlinear-equations)
 * [Steffensen's Method](#steffensen-s-method-for-systems-of-nonlinear-equations)
 * [Finite Difference Method](#finite-difference-method-for-systems-of-nonlinear-equations)
-* [Broyden's Method](#broyden-s-method)
+* [Broyden's Method](#broydens-method)
 ---
 # Secant Method for Systems of Nonlinear Equations
 

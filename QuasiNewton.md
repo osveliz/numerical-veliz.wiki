@@ -2,7 +2,7 @@ There are many different Quasi-Newton Methods. Code for all of these methods cov
 
 ### Table of Contents
 * [Secant Method](#secant-method-for-systems-of-nonlinear-equations)
-* [Steffensen's Method](#steffensen-s-method-for-systems-of-nonlinear-equations)
+* [Steffensen's Method](#steffensens-method-for-systems-of-nonlinear-equations)
 * [Finite Difference Method](#finite-difference-method-for-systems-of-nonlinear-equations)
 * [Broyden's Method](#broydens-method)
 ---

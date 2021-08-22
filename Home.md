@@ -35,7 +35,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 ### Fractals and Complex Plane
 * [Complex Plots](Complex-Plots)
 * [Newton Fractal](Newton-Fractal)
-* [Halley Fractal](Halley-Fractal)
+* [Halley Fractal](Halley's-Method)
 * [Householder Fractal](Householder-Fractal)
 * [Laguerre Fractal](Laguerre's-Method)
 * [Jarratt SPI Fractal](Jarratt-SPI-Fractal)

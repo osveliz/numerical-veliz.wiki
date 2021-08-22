@@ -107,3 +107,9 @@ The example at 8:08 had an error with the programming of f'(x). The bug caused t
 [![Generalized Halley's Method](https://img.youtube.com/vi/vV-8ctkMAY0/0.jpg "Generalized Halley's Method")](https://youtu.be/vV-8ctkMAY0)
 
 The video covering Generalized Halley's method can be found [here](https://youtu.be/vV-8ctkMAY0). Code is available [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GeneralHalley.m). Similar instructions can be found [here](Newton's-Method#solving-systems-of-equations).
+
+References:
+* "Abstract Padé-approximants for the solution of a sytem of nonlinear equations" by Cuyt and van der Cruyssen [doi](https://doi.org/10.1016/0898-1221(83)90119-0)
+* "Konstruktion und Durchführung von Iterationsverfabren höherer Ordnung" by Ehrmann [doi](https://doi.org/10.1007/BF00281379)
+* "The Solution of Equations by Continued Fractions" by Frame [doi](https://doi.org/10.1080/00029890.1953.11988293)
+* "Iterative Solution of Nonlinear Equations in Several Variables" by Ortega and Rheinboldt [books.google.com](https://books.google.com/books/about/Iterative_Solution_of_Nonlinear_Equation.html?id=UEFRfUZBpUEC)

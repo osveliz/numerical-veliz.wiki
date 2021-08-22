@@ -1,8 +1,9 @@
 ### Table of Contents
-* [Halley's Method](#halley-s-method)
+* [Halley's Method](../Plotting-Newton's-Method-and-Halley's-Method)
 * [Correction](#correction-to-video)
+* [Halley Fractal](#halley-fractal)
 
-# Halley's Method
+# Halley Fractal
 [![Halley Fractal video](https://img.youtube.com/vi/3WiVGSy_084/0.jpg "Halley's Method")](https://youtu.be/3WiVGSy_084)
 
 See [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Fractal) documentation.

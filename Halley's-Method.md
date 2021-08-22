@@ -101,3 +101,8 @@ See [Newton Fractal](https://github.com/osveliz/numerical-veliz/wiki/Newton-Frac
 [![Video Mistakes and How to Fix Them](https://img.youtube.com/vi/4jw0cjddmB8/0.jpg "Video Mistakes and How to Fix Them")](https://youtu.be/4jw0cjddmB8)
 
 The example at 8:08 had an error with the programming of f'(x). The bug caused the numbers in the table and the plots for that example to be incorrect. There is a separate issue in that example where 2 was written as the input instead of -2. Also there is typo in the name Christopher Wren at 0:46.
+
+# Generalized Halley's Method
+[![Generalized Halley's Method](https://img.youtube.com/vi/vV-8ctkMAY0/0.jpg "Generalized Halley's Method")](https://youtu.be/vV-8ctkMAY0)
+
+The video covering Generalized Halley's method can be found [here](https://youtu.be/vV-8ctkMAY0). Code is available [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GeneralHalley.m).

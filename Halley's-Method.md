@@ -1,5 +1,5 @@
 ### Table of Contents
-* [Halley's Method](../Plotting-Newton's-Method-and-Halley's-Method)
+* [Halley's Method](Plotting-Newton's-Method-and-Halley's-Method)
 * [Correction](#correction-to-video)
 * [Halley Fractal](#halley-fractal)
 

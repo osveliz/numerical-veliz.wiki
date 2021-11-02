@@ -55,6 +55,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Generalized Traub-Steffensen Method](QuasiNewton#steffensens-method-for-systems-of-nonlinear-equations)
 * [Generalized Finite Difference Method](QuasiNewton#finite-difference-method-for-systems-of-nonlinear-equations)
 * [Broyden's Method](QuasiNewton#broydens-method)
+* [Generalized Halley's Method](Halley's-Method#generalized-halleys-method)
 ## Minimization
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)

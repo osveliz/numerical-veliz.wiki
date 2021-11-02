@@ -106,7 +106,7 @@ The example at 8:08 had an error with the programming of f'(x). The bug caused t
 # Generalized Halley's Method
 [![Generalized Halley's Method](https://img.youtube.com/vi/vV-8ctkMAY0/0.jpg "Generalized Halley's Method")](https://youtu.be/vV-8ctkMAY0)
 
-The video covering Generalized Halley's method can be found [here](https://youtu.be/vV-8ctkMAY0). Code is available [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GeneralHalley.m). Similar instructions can be found [here](Newton's-Method#solving-systems-of-equations).
+The video covering Generalized Halley's method can be found [here](https://youtu.be/vV-8ctkMAY0). Code is available [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GeneralHalley.m). The code can be run online (no installation needed) via [octave-online](https://octave-online.net/bucket~2YYiD1JAEWhBKNuy5pwkks). Similar instructions can be found [here](Newton's-Method#solving-systems-of-equations).
 
 References:
 * "Abstract Padé-approximants for the solution of a sytem of nonlinear equations" by Cuyt and van der Cruyssen [doi](https://doi.org/10.1016/0898-1221(83)90119-0)

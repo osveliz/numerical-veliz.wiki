@@ -24,7 +24,7 @@ Solving nonlinear systems with Generalized Newton's Method is discussed in [this
 # Global Newton's Method
 [![Global Newton's Method video](https://img.youtube.com/vi/BGZfHxzZ-7c/0.jpg "Newton's Method")](https://youtu.be/BGZfHxzZ-7c)
 
-Globally convergent newton's method for a single equation, as well as nonlinear systems, to always find a solution (although the solution might be a minimum). Video can be found [here](https://youtu.be/BGZfHxzZ-7c) with single equation fractal code [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/GlobalNewtonFractal.plt) and nonlinear system fractal code [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GlobalNewtonFractal.jl). Documentation will be added to the [Newton Fractal page](Newton-Fractal).
+Globally convergent newton's method for a single equation, as well as nonlinear systems, to always find a solution (although the solution might be a minimum). Video can be found [here](https://youtu.be/BGZfHxzZ-7c) with single equation fractal code [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/GlobalNewtonFractal.plt) and nonlinear system fractal code [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GlobalNewtonFractal.jl). Visit [Newton Fractal page](Newton-Fractal) for additional documentation.
 
 
 ### References

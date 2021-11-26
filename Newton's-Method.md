@@ -20,3 +20,16 @@ Solving nonlinear systems with Generalized Newton's Method is discussed in [this
 * "Thomas Simpson and ‘Newton's method of approximation’: an enduring myth" by Kollerstrom [https://doi.org/10.1017/S0007087400029150](https://doi.org/10.1017/S0007087400029150)
 * "Essays on Several Curious and Useful Subjects, in Speculative and Mix'd Mathematicks" by Simpson [https://books.google.com/books?id=3HpYAAAAcAAJ&dq](https://books.google.com/books?id=3HpYAAAAcAAJ&dq)
 * "A New Treatise of Fluxions" by Simpson [https://books.google.com/books?id=GGZbUevBqskC](https://books.google.com/books?id=GGZbUevBqskC)
+
+# Global Newton's Method
+[![Global Newton's Method video](https://img.youtube.com/vi/BGZfHxzZ-7c/0.jpg "Newton's Method")](https://youtu.be/BGZfHxzZ-7c)
+
+Globally convergent newton's method for a single equation, as well as nonlinear systems, to always find a solution (although the solution might be a minimum). Video can be found [here](https://youtu.be/BGZfHxzZ-7c) with single equation fractal code [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/GlobalNewtonFractal.plt) and nonlinear system fractal code [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GlobalNewtonFractal.jl). Documentation will be added to the [Newton Fractal page](Newton-Fractal).
+
+
+### References
+* "Fractal Basins of Attraction Associated with a Damped Newton's Method" by Bogdan et al [https://www.jstor.org/stable/2653002](https://www.jstor.org/stable/2653002)
+* "Numerical methods for unconstrained optimization and nonlinear equations" by Dennis Jr and Schnabel [https://books.google.com/books?hl=en&lr=&id=ksvJTtJCx9cC&oi=fnd&pg=PR1&ots=BKlQGS9IGt&sig=BPKkOIGmU2it_rNqEDYY2Vtvh6k#v=onepage&q&f=false](https://books.google.com/books?hl=en&lr=&id=ksvJTtJCx9cC&oi=fnd&pg=PR1&ots=BKlQGS9IGt&sig=BPKkOIGmU2it_rNqEDYY2Vtvh6k#v=onepage&q&f=false)
+* "Applied numerical linear algebra" by Hager [https://openlibrary.org/books/OL2378827M/Applied_numerical_linear_algebra](https://openlibrary.org/books/OL2378827M/Applied_numerical_linear_algebra)
+* "Minimization of functions having Lipschitz continuous first partial derivatives" by Armijo [https://msp.org/pjm/1966/16-1/p01.xhtml](https://msp.org/pjm/1966/16-1/p01.xhtml)
+* "Iterative methods for the solution of equations" by J. F. Traub [https://openlibrary.org/works/OL1923690W/Iterative_methods_for_the_solution_of_equations?edition=ia%3Aiterativemethods0000trau](https://openlibrary.org/works/OL1923690W/Iterative_methods_for_the_solution_of_equations?edition=ia%3Aiterativemethods0000trau)

@@ -76,7 +76,7 @@ Change the palette to gray using `set palette gray`. Then alter the ending condi
 Then remove the background, recolor, and combine using your favorite photo editor such as [Paint.NET](https://www.getpaint.net/).
 
 # Multivariable Newton Fractals
-To find the new Iteration Function for each system of nonlinear equations it is recommended that you use the symbolic programming example program from the Generalized Newton's Method video to solve for these. You can run the program online [here](https://octave-online.net/bucket~4Zb53ftB5TeXSaLNXai7zG) with source code [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GeneralNewton.m) and documentation [here](Newton's-Method).
+To find the new Iteration Function for each system of nonlinear equations it is recommended that you use the symbolic programming example program from the Generalized Newton's Method [video](https://youtu.be/p0SBubUfwiI) to solve for these. You can run the program online [here](https://octave-online.net/bucket~4Zb53ftB5TeXSaLNXai7zG) with source code [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GeneralNewton.m) and documentation [here](Newton's-Method).
 ## x²-y=1 ; x-y²=-1
 ```gnuplot
 #x^2-y-1=0
@@ -108,7 +108,7 @@ a = complex(0.5,0.5)
 Create 3 square slices without ticks one for each variable set to zero. Setting `i=0` is the default by only plotting in the x and y. Set `x=0` by using `complex(0,x)` in place of `x` in the `splot`. Use the same process for `y=0`. It is best to rename the resulting images to keep track of which image is which plane. Then run the provided MATLAB / GNU Octave code found [here](https://github.com/osveliz/numerical-veliz/blob/master/photos/MultiVarNewtonFractal/square/3DFractal.m) to create a 3D model by combining the slices. Press any key to start the camera rotation.
 
 # Global Newton Fractals
-Following programs work similar to those described above. Code can be found [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/GlobalNewtonFractal.plt) and [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GlobalNewtonFractal.jl).
+Following programs work similar to those described above. Video covering the global newton method can be found [here](https://youtu.be/BGZfHxzZ-7c). Code can be found [here](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/GlobalNewtonFractal.plt) and [here](https://github.com/osveliz/numerical-veliz/blob/master/src/systems/GlobalNewtonFractal.jl).
 ![globalz^3-1](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/globalz3-1.png "z^3-1")
 ![globalz^3-1withi](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/globalz3-1div2i.png "z^3-1withi")
 ![globalz^2+1](https://github.com/osveliz/numerical-veliz/blob/master/photos/NewtonFractal/globalz2%2B1.png "z^2+1")

@@ -19,6 +19,18 @@ Reference links:
 * Barnes's paper [https://doi.org/10.1093/comjnl/8.1.66](https://doi.org/10.1093/comjnl/8.1.66)
 * Brent's papers [https://doi.org/10.1137/0710031](https://doi.org/10.1137/0710031) and [https://doi.org/10.1007/978-1-4684-2001-2_7](https://doi.org/10.1007/978-1-4684-2001-2_7)
 
+# Generalized Regula Falsi and Robinson's Method for Systems of Nonlinear Equations
+
+[![Alternative Secant Method video](https://img.youtube.com/vi/c2kSfJ8of7E/0.jpg "Robinson's Method for Systems of Nonlinear Equations")](https://youtu.be/c2kSfJ8of7E)
+
+The video covering this method can be found [here](https://youtu.be/c2kSfJ8of7E).
+
+Reference links:
+* Brent's paper [https://doi.org/10.1137/0710031](https://doi.org/10.1137/0710031)
+* Ortega and Rheinboldt [books.google.com](https://books.google.com/books/about/Iterative_Solution_of_Nonlinear_Equation.html?id=UEFRfUZBpUEC)
+* Korganoff's book "Méthodes de calcul numérique: Algèbre non linéaire, Vol 1" [wordlcat](https://www.worldcat.org/title/methodes-de-calcul-numerique/oclc/848108709]
+* Robinson's paper [https://epubs.siam.org/doi/abs/10.1137/0703057](https://epubs.siam.org/doi/abs/10.1137/0703057)
+
 # Steffensen's Method for Systems of Nonlinear Equations
 
 [![Generalized Steffensen's Method video](https://img.youtube.com/vi/ndf2vjXjXzQ/0.jpg "Steffensen's Method for Systems of Nonlinear Equations")](https://youtu.be/ndf2vjXjXzQ)

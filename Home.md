@@ -24,6 +24,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Newton's Method](Newton's-Method)
 * [Newton's Method Convergence Interval](Plotting-Newton's-Method-and-Halley's-Method)
 * [Horner's Method](Horner's-Method)
+* [Global Newton Method](QuasiNewton#generalized-regula-falsi-and-robinsons-method-for-systems-of-nonlinear-equations)
 * [Laguerre's Method](Laguerre's-Method)
 * [Halley's Method](Plotting-Newton's-Method-and-Halley's-Method)
 * [Householder's Method](Householder's-Method)
@@ -56,6 +57,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Generalized Finite Difference Method](QuasiNewton#finite-difference-method-for-systems-of-nonlinear-equations)
 * [Broyden's Method](QuasiNewton#broydens-method)
 * [Generalized Halley's Method](Halley's-Method#generalized-halleys-method)
+* [Global Newton Method](QuasiNewton#generalized-regula-falsi-and-robinsons-method-for-systems-of-nonlinear-equations)
 * [Generalized False Position Method](QuasiNewton#generalized-regula-falsi-and-robinsons-method-for-systems-of-nonlinear-equations)
 ## Minimization
 * [Ternary Search](Interval-based-Minimization)

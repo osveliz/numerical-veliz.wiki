@@ -56,6 +56,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Generalized Finite Difference Method](QuasiNewton#finite-difference-method-for-systems-of-nonlinear-equations)
 * [Broyden's Method](QuasiNewton#broydens-method)
 * [Generalized Halley's Method](Halley's-Method#generalized-halleys-method)
+* [Generalized False Position Method](QuasiNewton#generalized-regula-falsi-and-robinsons-method-for-systems-of-nonlinear-equations)
 ## Minimization
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)

@@ -23,7 +23,7 @@ Reference links:
 
 [![Alternative Secant Method video](https://img.youtube.com/vi/c2kSfJ8of7E/0.jpg "Robinson's Method for Systems of Nonlinear Equations")](https://youtu.be/c2kSfJ8of7E)
 
-The video covering this method can be found [here](https://youtu.be/c2kSfJ8of7E).
+The video covering these methods can be found [here](https://youtu.be/c2kSfJ8of7E).
 
 Reference links:
 * Brent's paper [https://doi.org/10.1137/0710031](https://doi.org/10.1137/0710031)

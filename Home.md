@@ -1,6 +1,6 @@
 # Welcome to the numerical-veliz wiki!
 
-[![MIT license](http://img.shields.io/badge/license-MIT-brightgreen.svg)](http://opensource.org/licenses/MIT)
+[![MIT license](http://img.shields.io/badge/license-MIT-brightgreen.svg)](http://opensource.org/licenses/MIT) ![GitHub last commit](https://img.shields.io/github/last-commit/osveliz/numerical-veliz) ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/osveliz/numerical-veliz) ![GitHub language count](https://img.shields.io/github/languages/count/osveliz/numerical-veliz) ![GitHub top language](https://img.shields.io/github/languages/top/osveliz/numerical-veliz) ![GitHub followers](https://img.shields.io/github/followers/osveliz?style=social) ![GitHub User's stars](https://img.shields.io/github/stars/osveliz?style=social)
 
 These programs are examples for Numerical Analysis tutorial videos created by Oscar Veliz [https://www.youtube.com/OscarVeliz](https://www.youtube.com/OscarVeliz). They are written in numerous languages such as C, Python, Haskell, SML/NJ, Julia, Ada, Rust, OCaml, Go, Kotlin, Perl, gnuplot, CLISP, Pascal, GNU Octave, and R. This accomplishes two tasks. The first to is to demonstrate that you can do Numerical Analysis in any language; that once you've learned one language you can program in anything. The second is to allow educators to use these programs as teaching tools without doing their students' homework for them. They are non-trivial, functional, and extensible pedagogical materials.
 

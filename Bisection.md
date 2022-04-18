@@ -9,7 +9,7 @@ The video for Bisection can be [https://youtu.be/MlP_W-obuNg](https://youtu.be/M
 
 [![Generalized Bisection video](https://img.youtube.com/vi/rMg61nfkZ3M/0.jpg "Generalized Bisection Method")](https://youtu.be/rMg61nfkZ3M)
 
-The video for Generalized Bisection Method can be found here [https://youtu.be/rMg61nfkZ3M](https://youtu.be/rMg61nfkZ3M). You can run the program online via [repl.it](https://replit.com/@osveliz/GeneralBisection#main.py). Code can also be found [here](../blob/master/src/systems/GeneralizedBisection.py). To run the program locally have [Python](https://www.python.org/) installed (including [numpy](https://numpy.org/) and [matplotlib](https://matplotlib.org/)) then type `python3 GeneralizedBisection.py`.
+The video for Generalized Bisection Method can be found here [https://youtu.be/rMg61nfkZ3M](https://youtu.be/rMg61nfkZ3M). You can run the program online via [repl.it](https://replit.com/@osveliz/GeneralBisection#main.py). Code can also be found [here](../blob/master/src/systems/GeneralizedBisection.py). To run the program locally have [Python](https://www.python.org/) installed (including [numpy](https://numpy.org/) and [matplotlib](https://matplotlib.org/)) then type `python3 GeneralizedBisection.py`. To create documentation use the command `python -m pydoc -w GeneralizedBisection`.
 
 ## Reference links:
 

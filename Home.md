@@ -15,7 +15,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 ---
 
 ## Root-Finding
-* [Bisection Method](False-Position-Method---Regula-Falsi)
+* [Bisection Method](Bisection#root-finding)
 * [False Position Method - Regula Falsi](False-Position-Method---Regula-Falsi)
 * [Fixed Point Iteration](Fixed-Point-Iteration)
 * [Aitken's Δ² Method](Steffensen's-Method)
@@ -59,6 +59,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Generalized Halley's Method](Halley's-Method#generalized-halleys-method)
 * [Global Newton Method](QuasiNewton#generalized-regula-falsi-and-robinsons-method-for-systems-of-nonlinear-equations)
 * [Generalized False Position Method](QuasiNewton#generalized-regula-falsi-and-robinsons-method-for-systems-of-nonlinear-equations)
+* [Generalized Bisection Method](Bisection#solving-nonlinear-systems)
 ## Minimization
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)

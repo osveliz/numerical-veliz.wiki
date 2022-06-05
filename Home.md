@@ -33,6 +33,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Muller's Method](Muller's-Method)
 * [Durand-Kerner Method](Simultaneous-Polynomial-Rootfinding)
 * [Aberth-Ehrlich](Simultaneous-Polynomial-Rootfinding)
+* [Graeffe's Method](Graeffe's-Method)
 ### Fractals and Complex Plane
 * [Complex Plots](Complex-Plots)
 * [Newton Fractal](Newton-Fractal)

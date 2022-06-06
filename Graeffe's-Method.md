@@ -7,7 +7,7 @@ To change the polynomial being solved update the instruction `f = x^3 - 13*x^2 +
 ## Special Installation Instructions
 You may also need to install Python and SymPy which can be done by running the command `pip install sympy` once Python is installed. Then from within Octave install the symbolic package using the command `pkg install -forge symbolic`. To check that it installed correctly run the command `pkg load symbolic`. You should only need to install SymPy and the symbolic package once.
 
-Reference links:
+## Reference links:
 * Graeffe's Version [https://publikationsserver.tu-braunschweig.de/receive/dbbs_mods_00051359](https://publikationsserver.tu-braunschweig.de/receive/dbbs_mods_00051359)
 * Dandelin's Version [https://eudml.org/doc/180464](https://eudml.org/doc/180464)
 * Lobachevskiĭ's Version [https://catalog.lindahall.org/permalink/01LINDAHALL_INST/19lda7s/alma999251234705961](https://catalog.lindahall.org/permalink/01LINDAHALL_INST/19lda7s/alma999251234705961)

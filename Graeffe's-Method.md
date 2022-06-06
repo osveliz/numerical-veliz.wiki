@@ -2,8 +2,6 @@
 
 The video covering Graeffe's Method (also called Graeffe-Dandelin-Lobachevskiĭ or Dandelin–Lobachesky–Graeffe method) can be found at [https://youtu.be/92oh5gYUP7Y](https://youtu.be/92oh5gYUP7Y). Example code is given in [Graeffe.m](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/Graeffe.m) file, written in GNU Octave. You can run the program online from [Octave-Online](https://octav.onl/knlvy869) (although it might time out). To run the program locally have Octave installed ([https://www.gnu.org/software/octave/](https://www.gnu.org/software/octave/)) then type `octave Graeffe.m` in the terminal in the directory where Graeffe.m is saved or run it from within the Octave application by typing the command `source("Graeffe.m")`.
 
-To change the polynomial being solved update the instruction `f = x^3 - 13*x^2 + 32*x - 20` to any desired polynomial.
-
 ## Special Installation Instructions
 
 You may also need to install Python and SymPy which can be done by running the command `pip install sympy` once Python is installed. Then from within Octave install the symbolic package using the command `pkg install -forge symbolic`. To check that it installed correctly run the command `pkg load symbolic`. You should only need to install SymPy and the symbolic package once.

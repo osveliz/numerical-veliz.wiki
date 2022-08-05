@@ -1,6 +1,6 @@
 [![Bairstow's Method video](https://img.youtube.com/vi/iUGEk6kngFw/0.jpg)](https://youtu.be/iUGEk6kngFw)
 
-The video covering Bairstows's Method can be found at [https://youtu.be/iUGEk6kngFw](https://youtu.be/iUGEk6kngFw). Example code is given in [Bairstow.py](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/Bairstow.py) file, written in Python. You can run the program online from [tbd](tbd) (although fractal code may timeout and may not be accessible from the server). To run the program locally have Python installed ([https://www.python.org/](https://www.python.org/)) then type `python Bairstow.py` in the terminal in the directory where it is saved.
+The video covering Bairstows's Method can be found at [https://youtu.be/iUGEk6kngFw](https://youtu.be/iUGEk6kngFw). Example code is given in [Bairstow.py](https://github.com/osveliz/numerical-veliz/blob/master/src/rootfinding/Bairstow.py) file, written in Python. You can run the program online from [http://tpcg.io/844BYG](http://tpcg.io/844BYG) (although fractal code may timeout and may not be accessible from the server). To run the program locally have Python installed ([https://www.python.org/](https://www.python.org/)) then type `python Bairstow.py` in the terminal in the directory where it is saved.
 
 ## Special Installation Instructions
 

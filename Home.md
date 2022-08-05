@@ -12,9 +12,11 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [System of Nonlinear Equations](#systems-of-nonlinear-equations)
 * [Minimization](#minimization)
 * [Series](#series)
+
 ---
 
 ## Root-Finding
+
 * [Bisection Method](Bisection#root-finding)
 * [False Position Method - Regula Falsi](False-Position-Method---Regula-Falsi)
 * [Fixed Point Iteration](Fixed-Point-Iteration)
@@ -34,22 +36,32 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Durand-Kerner Method](Simultaneous-Polynomial-Rootfinding)
 * [Aberth-Ehrlich](Simultaneous-Polynomial-Rootfinding)
 * [Graeffe's Method](Graeffe's-Method)
+* [Bairstow's Method](Bairstow's-Method)
+
 ### Fractals and Complex Plane
+
 * [Complex Plots](Complex-Plots)
 * [Newton Fractal](Newton-Fractal)
 * [Halley Fractal](Halley's-Method)
 * [Householder Fractal](Householder-Fractal)
 * [Laguerre Fractal](Laguerre's-Method)
 * [Jarratt SPI Fractal](Jarratt-SPI-Fractal)
+* [Bairstow Fractal](Bairstow's-Method)
+
 ### Hybrid Root-Finding
+
 * [Dekker's Method](Brent's-Method)
 * [Brent's Method](Brent's-Method)
 * [Newt-Safe](NewtSafe)
+
 ## Eigenvalues
+
 * [Power Method](Power-Method)
 * [Inverse Power Method](Power-Method)
 * [Rayleigh Quotient](Power-Method)
+
 ## Systems of Nonlinear Equations
+
 * [Generalized Fixed Point Iteration Method](Fixed-Point-Iteration#solving-systems-of-equations)
 * [Generalized Aitken-Steffensen Method](Steffensen's-Method#generalized-aitken-steffensen)
 * [Generalized Newton's Method](Newton's-method#solving-systems-of-equations)
@@ -61,13 +73,17 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Global Newton Method](QuasiNewton#generalized-regula-falsi-and-robinsons-method-for-systems-of-nonlinear-equations)
 * [Generalized False Position Method](QuasiNewton#generalized-regula-falsi-and-robinsons-method-for-systems-of-nonlinear-equations)
 * [Generalized Bisection Method](Bisection#solving-nonlinear-systems)
+
 ## Minimization
+
 * [Ternary Search](Interval-based-Minimization)
 * [Dichotomous Search](Interval-based-Minimization)
 * [Fibonacci Search](Interval-based-Minimization)
 * [Golden-section Search](Interval-based-Minimization)
 * [Jarratt's Method / Successive Parabolic Interpolation](Successive-Parabolic-Interpolation)
 * [Brent's Minimization Method](Brent's-Minimization-Method)
+
 ## Series
+
 * [Taylor Series](Taylor-Series)
 * [Machin-like formula](Computing-π) for π

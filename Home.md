@@ -87,3 +87,4 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 
 * [Taylor Series](Taylor-Series)
 * [Machin-like formula](Computing-π) for π
+* [Computing-e](Computing-e)

@@ -37,6 +37,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Aberth-Ehrlich](Simultaneous-Polynomial-Rootfinding)
 * [Graeffe's Method](Graeffe's-Method)
 * [Bairstow's Method](Bairstow's-Method)
+* [Jenkins‐Traub](Jenkins‐Traub)
 
 ### Fractals and Complex Plane
 
@@ -47,6 +48,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Laguerre Fractal](Laguerre's-Method)
 * [Jarratt SPI Fractal](Jarratt-SPI-Fractal)
 * [Bairstow Fractal](Bairstow's-Method)
+* [Jenkins‐Traub](Jenkins‐Traub)
 
 ### Hybrid Root-Finding
 

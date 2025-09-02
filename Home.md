@@ -38,7 +38,7 @@ These programs are examples for Numerical Analysis tutorial videos created by Os
 * [Graeffe's Method](Graeffe's-Method)
 * [Bairstow's Method](Bairstow's-Method)
 * [Jenkins‐Traub](Jenkins‐Traub)
-* [Lehmer-Schur](Lehmer-Schur)
+* [Lehmer‐Schur](Lehmer‐Schur)
 
 ### Fractals and Complex Plane
 
